@@ -1,0 +1,684 @@
+{
+  "songhaeginyeomgwan-seonbicheheomgwan": {
+    "zh": {
+      "background": "从展馆外墙的宋海肖像认出入口。馆内通过影像和遗物讲述他的主持生涯，参观时可把电视节目画面与实体展件对照看。",
+      "walk": "从玉浦路56街到正门，先看影像，再看展品，最后从馆外接回玉渊池步道。",
+      "photo": "从入口前方把肖像与整面墙一起拍入，室内拍摄遵照展厅标示。"
+    },
+    "en": {
+      "background": "Start with the portrait on the façade. Inside, broadcast footage and personal items trace Song Hae’s career and put the objects in their television context.",
+      "walk": "Enter from Okpo-ro 56-gil, watch the footage, then see the objects before returning to the Okyeonji path.",
+      "photo": "Frame the portrait and façade from the entrance approach. Follow the gallery signs for indoor photography."
+    },
+    "ja": {
+      "background": "外壁のソンヘの肖像が入口の目印です。館内では放送映像と遺品を見比べながら、司会者としての歩みをたどれます。",
+      "walk": "玉浦路56キルから正面へ。映像、展示品の順に見て、玉淵池の散策路へ戻ります。",
+      "photo": "入口の手前から肖像と外壁全体を。館内では撮影表示に従いましょう。"
+    },
+    "ko": {
+      "background": "외벽의 송해 초상이 입구의 표지입니다. 방송 영상과 유품을 함께 보면 진행자로 살아온 시간을 구체적으로 살펴볼 수 있습니다.",
+      "walk": "옥포로56길에서 정문으로 들어가 영상과 전시품을 차례로 보고 옥연지 산책로로 돌아가세요.",
+      "photo": "입구 앞에서 초상과 외벽을 한 프레임에 담고 실내에서는 촬영 안내를 따르세요."
+    }
+  },
+  "yongyeonsa": {
+    "zh": {
+      "background": "龙渊寺位于玉浦山谷，是桐华寺的末寺。沿进山方向观察殿堂如何借坡布置，近看木构屋檐与石阶的衔接。",
+      "walk": "由龙渊寺街抵达参道，沿坡上行，在院内停留后原路返回。",
+      "photo": "从台阶底部取景，将石阶和屋檐拍在同一画面。"
+    },
+    "en": {
+      "background": "This Donghwasa affiliate sits in an Okpo valley. Look at how the halls follow the slope and how the stone steps meet the timber eaves in the view uphill.",
+      "walk": "Follow Yongyeonsa-gil to the approach, walk uphill to the compound, then return the same way.",
+      "photo": "From the foot of the steps, compose the stone flight and roofline together."
+    },
+    "ja": {
+      "background": "玉浦の谷にある桐華寺の末寺です。斜面に沿う堂の配置と、石段の先に重なる木造の軒を見てみましょう。",
+      "walk": "龍淵寺キルから参道に入り、坂を上って境内を見た後、同じ道を戻ります。",
+      "photo": "石段の下から階段と屋根を一緒に収めます。"
+    },
+    "ko": {
+      "background": "옥포 골짜기에 있는 동화사의 말사입니다. 비탈을 따라 놓인 전각과 돌계단 위로 겹쳐 보이는 목조 처마를 살펴보세요.",
+      "walk": "용연사길에서 진입로를 따라 경내까지 올라갔다가 같은 길로 내려오세요.",
+      "photo": "계단 아래에서 돌계단과 지붕선을 함께 담아 보세요."
+    }
+  },
+  "mabijeong-byeokhwamaeul": {
+    "zh": {
+      "background": "村民生活场景画在土墙和屋墙上，农具、旧式灶台和田间劳动构成一条乡村生活线索。注意画面与原有屋墙的关系。",
+      "walk": "从马飞亭街入口沿主巷上行，选公共支巷看壁画，再回主巷下行。",
+      "photo": "斜拍整面土墙，把壁画、墙顶和石脚一并纳入画面。"
+    },
+    "en": {
+      "background": "Painted farm tools, kitchens and fieldwork connect the village’s murals to rural life. Notice how the pictures use the existing earthen walls and house fronts.",
+      "walk": "Enter from Mabijeong-gil, follow the main lane uphill and explore public side lanes before retracing the main lane.",
+      "photo": "Photograph an earthen wall at an angle to include the picture, wall cap and stone footing."
+    },
+    "ja": {
+      "background": "農具やかまど、農作業の絵が農村の暮らしを伝えます。土壁や家の外壁をどう画面に取り込んでいるかに注目しましょう。",
+      "walk": "馬飛亭キルから主路地を上り、通行できる脇道の壁画を見て主路地へ戻ります。",
+      "photo": "土壁を斜めから撮り、絵と壁の上端、石積みの足元まで入れます。"
+    },
+    "ko": {
+      "background": "농기구와 아궁이, 밭일을 그린 벽화가 농촌의 삶을 보여 줍니다. 기존 흙담과 집 벽을 그림에 어떻게 활용했는지 살펴보세요.",
+      "walk": "마비정길에서 큰 골목으로 올라가 공개된 샛길 벽화를 보고 큰 골목으로 돌아오세요.",
+      "photo": "흙담을 비스듬히 찍어 그림과 담장 위, 돌기단을 함께 넣으세요."
+    }
+  },
+  "nampyeongmunssibollisegeoji": {
+    "zh": {
+      "background": "南平文氏在旧寺址上规划聚居地，规整的宅地让瓦屋、院墙和巷道形成连续街景。这里仍有居民生活。",
+      "walk": "从仁兴3街进入，沿公共巷道穿过宅院之间，从街口折返。",
+      "photo": "用巷道的纵深呈现院墙和瓦顶，避开门内的私人空间。"
+    },
+    "en": {
+      "background": "The Nampyeong Mun clan laid out its settlement on a former temple site. Regular plots give the tiled roofs, walls and lanes a continuous streetscape in this living village.",
+      "walk": "Enter from Inheung 3-gil, walk the public lanes between the compounds and turn back at the street junction.",
+      "photo": "Use the lane as a sightline for walls and roof tiles, keeping private interiors out of frame."
+    },
+    "ja": {
+      "background": "旧寺院跡に区画を設けた南平文氏の集落です。整った敷地割が瓦屋根と塀の連なりを生み、現在も住民が暮らしています。",
+      "walk": "仁興3キルから入り、屋敷間の公道を歩いて辻で折り返します。",
+      "photo": "路地の奥行きを使って塀と屋根を撮り、門の内側は写さないようにします。"
+    },
+    "ko": {
+      "background": "옛 절터를 구획한 남평 문씨 집성촌입니다. 반듯한 필지 덕분에 기와지붕과 담이 연속해서 보이며 지금도 주민이 생활합니다.",
+      "walk": "인흥3길에서 마을로 들어가 집 사이 공용 골목을 걷고 길 어귀에서 돌아오세요.",
+      "photo": "골목의 깊이를 살려 담과 지붕을 담고 대문 안쪽은 촬영을 피하세요."
+    }
+  },
+  "hwawondongsan": {
+    "zh": {
+      "background": "花园公园的地形把高处观景和江边游览串起来。途中留意两条河流在视野里的不同方向，以及树冠打开后才出现的水面。",
+      "walk": "从沙门津路1街进园，沿园路上坡看江，返程可接沙门津渡口。",
+      "photo": "选择坡顶开阔处，把两岸与前景树冠同时收入画面。"
+    },
+    "en": {
+      "background": "Hwawon’s hillside connects elevated river views with a waterfront visit. Watch how the two waterways take different directions as breaks in the canopy reveal the water.",
+      "walk": "Enter from Samunjin-ro 1-gil, follow the park path uphill and link the return to Samunjin Ferry Landing.",
+      "photo": "Use a clear opening near the top to frame riverbanks behind the foreground canopy."
+    },
+    "ja": {
+      "background": "花園公園の斜面は、高台の展望と川辺の散策をつなぎます。木々が開けると、二つの川が違う方向へ延びる様子を見渡せます。",
+      "walk": "沙門津路1キルから入り、園路を上って川を眺め、戻りに沙門津の渡し場へ。",
+      "photo": "高台の開けた所から手前の樹冠と両岸を収めます。"
+    },
+    "ko": {
+      "background": "화원동산의 언덕은 높은 곳의 강 전망과 강변 산책을 이어 줍니다. 나무 사이가 트이면 두 물길이 서로 다른 방향으로 뻗는 모습이 보입니다.",
+      "walk": "사문진로1길에서 들어가 공원 길을 오르고 돌아오는 길에 사문진나루터를 둘러보세요.",
+      "photo": "언덕 위 시야가 트인 곳에서 나무 윗부분과 양쪽 강둑을 함께 담으세요."
+    }
+  },
+  "samunjinnaruteo": {
+    "zh": {
+      "background": "沙门津曾是水路商贩进入大邱的渡口。看临水码头与后方酒幕村的位置关系，就能理解卸货、停留和补给为何集中在这一带。",
+      "walk": "从沙门津路1街走向渡口标牌，沿江看码头，再走回酒幕村。",
+      "photo": "站在标牌外侧，把渡口牌、船只和洛东江拍在一幅画面里。"
+    },
+    "en": {
+      "background": "Samunjin was a river gateway for traders reaching Daegu. The landing and the tavern village behind it show how boats, cargo and supplies came together here.",
+      "walk": "Walk from Samunjin-ro 1-gil to the landing sign, follow the public riverside path, then return to the tavern village.",
+      "photo": "From outside the gate, frame the sign with the boats and Nakdong River behind it."
+    },
+    "ja": {
+      "background": "沙門津は水運で大邱に入る商人の渡し場でした。船着き場と背後の酒幕村の位置関係から、荷揚げと休息の場が近かった理由が分かります。",
+      "walk": "沙門津路1キルから渡し場の標識へ進み、川沿いを歩いて酒幕村へ戻ります。",
+      "photo": "看板の外側から船と洛東江を含めて撮ります。"
+    },
+    "ko": {
+      "background": "사문진은 물길로 대구에 들어오던 상인들의 나루였습니다. 선착장 뒤에 주막촌이 붙어 있어 짐을 내리고 쉬던 공간의 관계가 드러납니다.",
+      "walk": "사문진로1길에서 나루터 표지까지 걷고 강변 길을 둘러본 뒤 주막촌으로 돌아오세요.",
+      "photo": "표지 바깥에서 나루 간판과 배, 낙동강을 한 장에 담으세요."
+    }
+  },
+  "hwawonjayeonhyuyangnim": {
+    "zh": {
+      "background": "林间小屋与住宿楼沿山谷分布，建筑与坡地的高差是看点。把这里作为森林停留点，或与上方龙门寺安排在同一天。",
+      "walk": "从休养林路到管理入口，先看园内动线，再按开放区域沿谷走一段。",
+      "photo": "从公共园路将林间小屋和坡上的树木一并入镜。"
+    },
+    "en": {
+      "background": "Cabins and a lodge are spread along the wooded valley. Their placement across the slope is worth noticing, especially on a visit combined with Yongmunsa uphill.",
+      "walk": "Enter from Hwawonhyuyangnim-gil, check the paths at the entrance and walk the open section of the valley.",
+      "photo": "From a public path, frame a cabin with the trees rising behind it."
+    },
+    "ja": {
+      "background": "森のキャビンと宿泊棟が谷沿いに点在します。斜面を生かした配置を見ながら、上方の龍門寺と同じ日に回れます。",
+      "walk": "休養林キルから管理入口へ。案内を見て、開放されている谷沿いの区間を歩きます。",
+      "photo": "公共の園路から小屋と背後の斜面の木々を一緒に収めます。"
+    },
+    "ko": {
+      "background": "숲속의 집과 숙박동이 골짜기를 따라 흩어져 있습니다. 경사를 살린 배치를 눈여겨보고 위쪽 용문사와 같은 날 둘러보세요.",
+      "walk": "휴양림길 관리 입구에서 동선을 확인하고 개방된 골짜기 구간을 걸으세요.",
+      "photo": "공용 길에서 숲속의 집과 비탈 위 나무를 함께 담으세요."
+    }
+  },
+  "yongmunsa": {
+    "zh": {
+      "background": "这是花园邑琵瑟山半山的龙门寺，属曹溪宗桐华寺系统。近看殿堂的彩绘木构，远看石阶怎样把坡地和殿前空间连起来。",
+      "walk": "沿花园休养林路上行到寺院，先看下方石阶，再到殿前，原路下山。",
+      "photo": "从阶下取正面，石阶作前景，彩绘檐下保留细节。"
+    },
+    "en": {
+      "background": "This Hwawon temple sits partway up Biseulsan and is affiliated with Donghwasa in the Jogye Order. Look for painted timbers and the steps linking the hillside to the hall.",
+      "walk": "Follow Hwawonhyuyangnim-gil uphill, view the steps first, then the hall frontage, and retrace your approach.",
+      "photo": "Shoot from below the stairs with the steps in the foreground and the painted eaves above."
+    },
+    "ja": {
+      "background": "花園邑の琵瑟山中腹にある曹渓宗・桐華寺の末寺です。彩色された木組みと、斜面から堂前へ続く石段を見ましょう。",
+      "walk": "花園休養林キルを上り、石段、堂の正面の順に見て同じ道で下ります。",
+      "photo": "石段の下から正面を撮り、階段を手前に彩色の軒を上に入れます。"
+    },
+    "ko": {
+      "background": "화원읍 비슬산 중턱에 있는 조계종 동화사의 말사입니다. 전각의 단청과 비탈에서 법당 앞으로 잇는 돌계단을 함께 살펴보세요.",
+      "walk": "화원휴양림길을 올라 돌계단과 전각 앞을 차례로 보고 같은 길로 내려오세요.",
+      "photo": "계단 아래에서 단청 처마와 돌계단을 정면 구도로 담으세요."
+    }
+  },
+  "hwawonsijang": {
+    "zh": {
+      "background": "花园市场把常设商铺和五日集结合在一起。遮棚下是连续的店面，赶集日可从摊位与店铺的衔接看传统市场如何使用街道。",
+      "walk": "从仁兴街进市场，沿遮棚通道走一遍，再回到想买食物的摊位。",
+      "photo": "从通道口斜拍摊位和屋顶，取景前先给顾客让路。"
+    },
+    "en": {
+      "background": "Permanent shops and a five-day market share the same space here. On market days, look at how temporary stalls meet the rows of shops beneath the canopy.",
+      "walk": "Enter from Inheung-gil, walk the covered aisle, then return to the stalls where you want to buy food.",
+      "photo": "Frame the stalls and roof from the aisle entrance while leaving room for shoppers."
+    },
+    "ja": {
+      "background": "常設店と五日市が共存する市場です。市の日は仮設の露店が屋根の下の常設店とどうつながるかを見てみましょう。",
+      "walk": "仁興キルから入り、屋根付き通路を一巡して、買いたい屋台へ戻ります。",
+      "photo": "通路口から屋根と店先を斜めに撮り、買い物客の通行を空けます。"
+    },
+    "ko": {
+      "background": "상설 점포와 오일장이 한 공간에 있습니다. 장날에는 차양 아래 상점과 임시 좌판이 맞닿는 모습을 살펴보세요.",
+      "walk": "인흥길에서 들어가 지붕 있는 통로를 한 바퀴 걷고 사고 싶은 먹거리 좌판으로 돌아오세요.",
+      "photo": "통로 입구에서 지붕과 좌판을 비스듬히 담되 손님들 길을 비워 주세요."
+    }
+  },
+  "biseulsan-yugasa": {
+    "zh": {
+      "background": "瑜伽寺的建寺历史可追溯至新罗兴德王时期。寺院位于琵瑟山西麓，观赏重点是前院、石阶与木构殿堂沿山势逐层排开。",
+      "walk": "从瑜伽寺街步行进院，先看前院再沿石阶看殿堂，把登山另作一段。",
+      "photo": "在院前开阔处用石阶引向正殿，避开参拜动线。"
+    },
+    "en": {
+      "background": "Yugasa traces its foundation to the reign of Silla’s King Heungdeok. On Biseulsan’s west slope, its courtyard, steps and timber halls rise in tiers with the terrain.",
+      "walk": "Walk in from Yugasa-gil, see the front court and climb the steps toward the halls. Plan any summit hike separately.",
+      "photo": "Use the steps to lead the eye toward the hall from the open front court, leaving the worship route clear."
+    },
+    "ja": {
+      "background": "新羅の興徳王の時代に創建されたと伝わります。琵瑟山西麓の地形に沿い、前庭、石段、木造の堂が段をなします。",
+      "walk": "瑜伽寺キルから入り、前庭と石段上の堂を順に見ます。登山は別の行程にしましょう。",
+      "photo": "前庭の開けた所から石段を使って堂に視線を導き、参拝の通路を空けます。"
+    },
+    "ko": {
+      "background": "신라 흥덕왕 때 창건된 절입니다. 비슬산 서쪽 지형을 따라 앞마당과 돌계단, 목조 전각이 층층이 놓여 있습니다.",
+      "walk": "유가사길에서 들어가 앞마당을 보고 돌계단을 올라 전각을 둘러보세요. 산행은 별도 일정으로 잡습니다.",
+      "photo": "앞마당에서 돌계단으로 시선을 전각까지 잇고 참배 동선은 비워 주세요."
+    }
+  },
+  "biseulsangullipgongwon": {
+    "zh": {
+      "background": "公园覆盖琵瑟山的山地，坡脚、林段和开阔的杜鹃坡各有不同视野。花季可以观察花坡怎样沿山脊展开。",
+      "walk": "先在地图选定登山口，沿同一条标记线路上行，到预定折返点后沿原路下撤。",
+      "photo": "从指定步道拍花坡和远处山脊，勿踩进花丛。"
+    },
+    "en": {
+      "background": "The county park takes in Biseulsan’s slopes, where the views change from the wooded lower paths to open azalea slopes. In bloom, the flowers trace the shape of the ridge.",
+      "walk": "Choose a trailhead on the map, ascend a marked path and retrace it from your planned turnaround point.",
+      "photo": "Photograph the flower slope with the distant ridge from the marked path."
+    },
+    "ja": {
+      "background": "琵瑟山の山域に広がる公園で、林の道からツツジの開けた斜面へ眺めが変わります。花の時期には群落が稜線の形を描きます。",
+      "walk": "地図で登山口を決め、標識のある道を登って予定の地点から引き返します。",
+      "photo": "指定路からツツジの斜面と遠くの稜線を撮ります。"
+    },
+    "ko": {
+      "background": "비슬산 산지에 걸친 공원으로 숲길에서 트인 참꽃 비탈로 시야가 달라집니다. 꽃철에는 군락이 능선을 따라 펼쳐지는 모습을 볼 수 있습니다.",
+      "walk": "지도에서 들머리를 정하고 표시된 길로 올라 예정한 지점에서 같은 길로 돌아오세요.",
+      "photo": "지정 탐방로 위에서 참꽃 비탈과 멀리 보이는 능선을 함께 찍으세요."
+    }
+  },
+  "dalseonghwaseokbangmulgwan": {
+    "zh": {
+      "background": "达城化石博物馆的展品以化石与岩石为主。观察标本时先看整体轮廓，再读标签比对它们来自什么生物或地层。",
+      "walk": "从科技大道6街到馆门，入馆沿展厅顺序走，最后回到最想细看的标本。",
+      "photo": "馆外斜拍玻璃立面和入口标识。馆内以展厅的拍摄规定为准。"
+    },
+    "en": {
+      "background": "Dalseong’s museum focuses on fossils and rocks. Compare the outlines of specimens first, then read the labels to see which organisms or strata they came from.",
+      "walk": "Enter from Techno-daero 6-gil, follow the gallery sequence and revisit a specimen that caught your eye.",
+      "photo": "Photograph the glass façade and entrance sign at an angle. Follow the gallery photography rules indoors."
+    },
+    "ja": {
+      "background": "化石と岩石を中心に展示する博物館です。標本の輪郭を比べてから、ラベルで生物や地層の違いを確かめましょう。",
+      "walk": "テクノ大路6キルから入り、展示順に見て、気になった標本に戻ります。",
+      "photo": "外からガラスの正面と館名を斜めに撮ります。館内では撮影案内に従います。"
+    },
+    "ko": {
+      "background": "화석과 암석을 중심으로 전시하는 박물관입니다. 표본 윤곽을 먼저 비교한 뒤 설명표에서 생물과 지층을 확인하세요.",
+      "walk": "테크노대로6길에서 들어가 전시 순서를 따라 관람한 뒤 관심 있는 표본으로 돌아오세요.",
+      "photo": "밖에서 유리 외벽과 입구 표지를 비스듬히 담고 안에서는 촬영 안내를 따르세요."
+    }
+  },
+  "gungnipdaegugwahakgwan": {
+    "zh": {
+      "background": "国立大邱科学馆于2013年开放，展览、教育与互动体验同处一园区。到馆后先确认展厅与预约项目各自的入口。",
+      "walk": "科技大道6街进园，先到主馆看展，再前往预约的活动场次。",
+      "photo": "以入口广场为前景拍主馆，拍互动装置时留出操作空间。"
+    },
+    "en": {
+      "background": "Opened in 2013, the science museum brings exhibitions, education and hands-on activities together. Locate the exhibition entrance and any booked venue before starting.",
+      "walk": "Enter from Techno-daero 6-gil, tour the main museum, then go to any timed activity you booked.",
+      "photo": "Use the entrance plaza as foreground for the main building and leave room around hands-on exhibits."
+    },
+    "ja": {
+      "background": "2013年開館の科学館で、展示、学習、体験が一つの敷地に集まります。展示室と予約会場の入口を先に見ておきましょう。",
+      "walk": "テクノ大路6キルから入り、本館の展示を見て予約した体験へ進みます。",
+      "photo": "入口広場を手前に本館を撮り、体験装置では操作する人の場所を空けます。"
+    },
+    "ko": {
+      "background": "2013년에 문을 연 과학관으로 전시와 교육, 체험 시설이 한곳에 있습니다. 전시관과 예약 프로그램 장소의 입구를 먼저 확인하세요.",
+      "walk": "테크노대로6길에서 들어가 본관 전시를 본 뒤 예약한 체험으로 이동하세요.",
+      "photo": "입구 광장을 앞에 두고 본관을 담고 체험 장치 주변에는 사용할 공간을 남겨 두세요."
+    }
+  },
+  "dalseong-hyeonpung-seokbinggo": {
+    "zh": {
+      "background": "玄风石冰库建于1730年，花岗岩库室覆土后形成低矮草丘。外观观察重点是入口与覆土轮廓之间的高差。",
+      "walk": "抵达上里后从公共通道看冰库外部，沿开放边界观察侧面，再回入口。",
+      "photo": "从侧前方拍石门和草丘，避免绕进围栏。"
+    },
+    "en": {
+      "background": "Built in 1730, Hyeonpung’s granite ice store sits beneath a low earthen mound. Compare the entrance level with the outline of the grass above it.",
+      "walk": "At Sang-ri, view the exterior from the public approach, look along the open boundary and return to the entry point.",
+      "photo": "Photograph the stone doorway and mound from a front-side angle outside the fence."
+    },
+    "ja": {
+      "background": "1730年に造られた花崗岩の氷庫は、土をかぶせた低い草の丘になっています。入口と地表の高低差が外観の見どころです。",
+      "walk": "上里の公道から外観を見て、公開範囲で側面を観察し、入口へ戻ります。",
+      "photo": "柵の外の斜め前から入口と草の丘を撮ります。"
+    },
+    "ko": {
+      "background": "1730년에 쌓은 화강암 얼음 창고 위로 흙을 덮어 낮은 풀 언덕이 되었습니다. 입구와 봉분처럼 보이는 지표의 높이 차이를 살펴보세요.",
+      "walk": "상리의 공용 진입로에서 외관을 보고 공개된 경계를 따라 옆면을 살핀 뒤 돌아오세요.",
+      "photo": "울타리 밖 비스듬한 앞쪽에서 돌 입구와 풀 언덕을 담으세요."
+    }
+  },
+  "hyeonpunghyanggyo": {
+    "zh": {
+      "background": "玄风乡校承担地方儒学教育与祭祀。门、院和厅堂的位置关系，能看出学习空间与礼仪空间如何组织。",
+      "walk": "从玄风东路20街到门口，先看入口和围墙，院门开放时再沿访客通道入内。",
+      "photo": "在巷口对准院门，保留两侧墙线表现院落尺度。"
+    },
+    "en": {
+      "background": "The school combined local Confucian education and rites. The gate, court and halls show how spaces for teaching and ceremony were organised.",
+      "walk": "Approach from Hyeonpungdong-ro 20-gil, see the gate and enclosure, then follow the visitor path if the courtyard is open.",
+      "photo": "Frame the gate with both enclosing walls from the lane to show the scale of the compound."
+    },
+    "ja": {
+      "background": "玄風郷校は地方の儒学教育と祭祀を担いました。門、庭、堂の関係から学びと礼の空間構成が分かります。",
+      "walk": "玄風東路20キルから門へ。壁と入口を見て、開門時は見学路を進みます。",
+      "photo": "路地から門と両側の塀を撮り、敷地の広がりを出します。"
+    },
+    "ko": {
+      "background": "현풍향교는 지역 유학 교육과 제향을 맡았습니다. 문과 마당, 전각의 관계에서 배움과 의례 공간의 짜임을 볼 수 있습니다.",
+      "walk": "현풍동로20길에서 문과 담을 보고, 문이 열려 있으면 관람 동선을 따르세요.",
+      "photo": "골목에서 대문과 양쪽 담을 함께 찍어 공간의 규모를 보여 주세요."
+    }
+  },
+  "dalseongbojeonmangdae": {
+    "zh": {
+      "background": "展望台是观察达城堰与洛东江水道的高点。先找堰线和河岸，再用岸上的道路与低地判断水工设施的尺度。",
+      "walk": "由琵瑟路抵达展望台入口，在开放观景区看江面，再下到出入口。",
+      "photo": "用横幅把水堰、河道和对岸一起拍入，护栏外不取景。"
+    },
+    "en": {
+      "background": "From above the Dalseong Weir, pick out the barrier and both riverbanks. Roads and low ground behind the shore give the river engineering a sense of scale.",
+      "walk": "Approach from Biseul-ro, visit the open viewing area, then return to the entrance.",
+      "photo": "Use a wide frame for the weir, channel and far bank from inside the railing."
+    },
+    "ja": {
+      "background": "達城堰を高所から見下ろせます。堰と両岸を見つけ、道路や低地と見比べると水利施設の規模が分かります。",
+      "walk": "琵瑟路から入口へ。開放中の展望スペースで川を見て入口へ戻ります。",
+      "photo": "柵内から堰、流路、対岸を横構図で収めます。"
+    },
+    "ko": {
+      "background": "달성보를 내려다보며 보와 양쪽 강둑을 찾아보세요. 강변 도로와 낮은 땅을 함께 보면 수리 시설의 규모를 가늠할 수 있습니다.",
+      "walk": "비슬로에서 전망대 입구로 가서 개방된 관람 구역에서 강을 보고 돌아오세요.",
+      "photo": "난간 안에서 보와 물길, 건너편 강둑을 가로로 담으세요."
+    }
+  },
+  "dalseongnoeulgongwon": {
+    "zh": {
+      "background": "晚霞公园在洛东江骑行轴线上，适合观察河岸如何同时容纳自行车通行和停留看景。到江边后再找无遮挡的西侧天空。",
+      "walk": "从下里公园入口走到河岸，在步行空间看晚霞，天色变暗前回入口。",
+      "photo": "面向开阔水面，保留一段岸线作为轮廓，别把三脚架放到车道上。"
+    },
+    "en": {
+      "background": "The park sits on the Nakdong cycling corridor, with space for riders to pass and visitors to pause. At the river, look for an open view of the western sky.",
+      "walk": "Walk from the Ha-ri entrance to the river, watch dusk from the walking area and return before it gets dark.",
+      "photo": "Keep a strip of bank in the frame against the open water and keep tripods off the cycle lane."
+    },
+    "ja": {
+      "background": "洛東江の自転車道沿いで、通行と眺望のための空間が分かれています。川辺で西の空が開ける所を探しましょう。",
+      "walk": "下里の入口から川岸へ。歩行者スペースで夕景を見て暗くなる前に戻ります。",
+      "photo": "水面と岸の輪郭を入れ、三脚は自転車道に置かないようにします。"
+    },
+    "ko": {
+      "background": "낙동강 자전거길을 따라 지나가는 사람과 머무는 사람이 각자의 공간을 쓰는 공원입니다. 강변에서 서쪽 하늘이 트인 곳을 찾으세요.",
+      "walk": "하리 입구에서 강변으로 걸어가 보행 공간에서 노을을 보고 어두워지기 전에 돌아오세요.",
+      "photo": "물과 강둑의 윤곽을 함께 담고 삼각대는 자전거길에 두지 마세요."
+    }
+  },
+  "dodongseowon": {
+    "zh": {
+      "background": "道东书院纪念金宏弼，是世界遗产「韩国的书院」的一处。沿坡观察院门、讲堂与上方祭祀区域的层次，以及台基如何处理高差。",
+      "walk": "从靠江入口进，循开放参观线拾级而上，经过讲学空间再回前院。",
+      "photo": "从前院斜拍台基、石阶和木构，画面更容易呈现坡地层次。"
+    },
+    "en": {
+      "background": "Part of UNESCO’s Seowon group, Dodong commemorates Kim Goeng-pil. Follow the sequence from gate to lecture hall toward the ritual area, noticing how platforms absorb the slope.",
+      "walk": "Enter on the river side, climb the open visitor route past the teaching space and return to the front court.",
+      "photo": "From the front court, frame the base, steps and timber together at an angle to show elevation."
+    },
+    "ja": {
+      "background": "金宏弼を祀る道東書院は世界遺産「韓国の書院」の構成資産です。門、講堂、上段の祭祀空間と、斜面を受ける基壇を見比べましょう。",
+      "walk": "川側から入り、公開の見学路を上って講学空間を見た後、前庭へ戻ります。",
+      "photo": "前庭から基壇、石段、木組みを斜めに撮ると高低差が伝わります。"
+    },
+    "ko": {
+      "background": "김굉필을 기리는 도동서원은 세계유산 한국의 서원에 속합니다. 문에서 강당과 위쪽 제향 공간으로 이어지는 배치와 경사를 받치는 기단을 보세요.",
+      "walk": "강 쪽에서 들어가 공개된 관람 길을 따라 강학 공간을 지나 앞마당으로 돌아오세요.",
+      "photo": "앞마당에서 기단과 계단, 목조 전각을 비스듬히 담아 높낮이를 보여 주세요."
+    }
+  },
+  "dalseonggunnakdonggangnepocheubaelli": {
+    "zh": {
+      "background": "休闲运动谷利用求智一带的江边地形布置房车与自驾营位。抵达后先确认自己预订的营区和水岸步行范围。",
+      "walk": "从求智西路到营地管理入口，办好入住后从营位沿公共通道走向江边。",
+      "photo": "在公共空地把远处河岸和营地轮廓一起拍入，避开其他住客的营位内部。"
+    },
+    "en": {
+      "background": "The Guji riverfront accommodates caravans and car camping. On arrival, identify your booked section and the public walking areas beside the water.",
+      "walk": "Enter from Gujiseo-ro, check in and follow public paths from your pitch toward the river.",
+      "photo": "From an open shared area, frame the riverside and the outline of the camp while respecting other pitches."
+    },
+    "ja": {
+      "background": "求智の川辺にキャラバン区画とオートサイトがあります。着いたら予約した区画と水辺の歩行範囲を確認しましょう。",
+      "walk": "求智西路から管理入口へ。受付後、共用通路を歩いて水辺へ向かいます。",
+      "photo": "共用の空き地から川岸とキャンプ場を撮り、他の利用者の区画内は写さないようにします。"
+    },
+    "ko": {
+      "background": "구지 강변에 카라반과 자동차 야영 구역이 있습니다. 도착하면 예약한 구역과 물가의 공용 산책 범위를 확인하세요.",
+      "walk": "구지서로의 관리 입구에서 입실 수속을 한 뒤 공용 길로 강변을 향해 걸으세요.",
+      "photo": "공용 빈터에서 강둑과 캠핑장 윤곽을 담고 다른 이용객의 자리 안은 피하세요."
+    }
+  },
+  "dalseongseupjisaengtaehakseupgwan": {
+    "zh": {
+      "background": "学习馆把达城湿地的动植物和生境整理为展览。先从展板认识水边、草地等不同环境，再回到馆外对照实景。",
+      "walk": "从九罗1街到正门，先走展厅，再按现场开放范围接湿地步道。",
+      "photo": "馆前拍外观与馆名，进入湿地后从步道取景。"
+    },
+    "en": {
+      "background": "The centre interprets the wetland’s wildlife and habitats. Use exhibits to identify waterside and grassland habitats, then look for their features outside.",
+      "walk": "Enter from Gura 1-gil, tour the exhibits and connect to the wetland path where access is open.",
+      "photo": "Photograph the building and sign at the front, then use the designated wetland path for landscape shots."
+    },
+    "ja": {
+      "background": "達城湿地の動植物と生息環境を紹介する施設です。展示で水辺と草地の違いを知り、屋外で実景を見比べましょう。",
+      "walk": "九羅1キルから正面へ。展示を見た後、開放範囲に従って湿地の散策路へ。",
+      "photo": "館前で外観と館名を撮り、湿地では歩道から撮影します。"
+    },
+    "ko": {
+      "background": "달성습지의 동식물과 서식지를 설명하는 전시관입니다. 전시에서 물가와 풀밭의 차이를 보고 밖에서 실제 모습과 비교하세요.",
+      "walk": "구라1길 정문에서 전시를 둘러보고 개방 범위에 따라 습지 탐방로로 이어 가세요.",
+      "photo": "정면에서 건물과 간판을 찍고 습지에서는 탐방로에서 촬영하세요."
+    }
+  },
+  "daemyeongyusuji": {
+    "zh": {
+      "background": "大明蓄洪池于1992年建成以缓解城西工业区洪涝。沿步道看芦苇带和开阔洼地，能看出蓄洪空间与湿地植被的交界。",
+      "walk": "在大泉洞按开放入口进入，沿指定步道到视野开阔处，再原路退出。",
+      "photo": "从步道侧拍芦苇与低地，近景选靠步道而不必踩入草地的位置。"
+    },
+    "en": {
+      "background": "Built in 1992 to reduce flooding in the Seongseo industrial area, the basin now forms part of Daegu’s wetland landscape. Look for the transition between reeds and low open ground.",
+      "walk": "Enter at the open Daecheon-dong access point, follow the marked path to a clear view and retrace it.",
+      "photo": "Frame grasses and the low basin from the side of the path without stepping into vegetation."
+    },
+    "ja": {
+      "background": "城西工業団地の浸水を抑えるため1992年に整備された遊水池です。ヨシ原と開けた低地の境界を歩道から見てみましょう。",
+      "walk": "大泉洞の開放入口から指定路を歩き、視界の開ける所から同じ道で戻ります。",
+      "photo": "植物の中に入らず、道の脇からヨシと低地を撮ります。"
+    },
+    "ko": {
+      "background": "성서산업단지 침수를 줄이기 위해 1992년에 만든 유수지입니다. 갈대밭과 트인 낮은 지대의 경계를 탐방로에서 살펴보세요.",
+      "walk": "대천동의 개방된 입구에서 지정 탐방로를 따라 시야가 트이는 곳까지 갔다가 돌아오세요.",
+      "photo": "풀밭에 들어가지 않고 길가에서 갈대와 낮은 지대를 함께 담으세요."
+    }
+  },
+  "gangjeonggoryeongbo": {
+    "zh": {
+      "background": "江亭高灵堰横跨大邱多斯邑与庆尚北道高灵之间的洛东江。沿大邱一侧辨认堰体与跨河通道，再对照两岸的位置。",
+      "walk": "从江亭本街沿大邱侧前往河岸，在公共步行区域看水堰，再沿同侧返回。",
+      "photo": "在岸边用斜向构图表现堰体横跨河道的长度。"
+    },
+    "en": {
+      "background": "The weir spans the Nakdong between Dasa in Daegu and Goryeong in North Gyeongsang. From the Daegu shore, distinguish the barrier and crossing against both riverbanks.",
+      "walk": "Approach from Gangjeongbon-gil, view the structure from the public riverside and return along the same bank.",
+      "photo": "Shoot obliquely from the bank to show the length of the barrier across the river."
+    },
+    "ja": {
+      "background": "大邱の多斯邑と慶尚北道の高霊の間で洛東江を横切る堰です。大邱側から堰と横断路、両岸の位置を見比べます。",
+      "walk": "江亭本キルから大邱側の川岸へ。公共の歩行スペースから堰を眺め、同じ岸を戻ります。",
+      "photo": "川岸から斜めに撮り、対岸へ延びる堰の長さを見せます。"
+    },
+    "ko": {
+      "background": "대구 다사와 경북 고령 사이 낙동강을 가로지르는 보입니다. 대구 쪽에서 보와 횡단 통로를 양쪽 강둑과 비교해 보세요.",
+      "walk": "강정본길에서 대구 쪽 강변 공용 보행 구역으로 가서 보를 보고 같은 강둑으로 돌아오세요.",
+      "photo": "강둑에서 비스듬히 찍어 물길을 가로지르는 보의 길이를 보여 주세요."
+    }
+  },
+  "dalseong-hamokjeong": {
+    "zh": {
+      "background": "霞鹜亭是李宗文于1604年营建的别堂。看它面向庭院的开敞空间，以及屋檐投下的阴影如何勾出廊台。",
+      "walk": "由霞鹜亭街到入口，沿允许通行处看正面与侧面后折返。",
+      "photo": "在院外或开放处斜拍屋檐与廊台，保留建筑一角表现层次。"
+    },
+    "en": {
+      "background": "Yi Jong-mun built Hamokjeong in 1604 as a detached hall. Look at the open space facing the court and the eave shadow across the veranda.",
+      "walk": "Approach from Hamokjeong-gil and look at the front and side from the permitted route before returning.",
+      "photo": "From outside the court or an open area, frame one corner to show the eaves and veranda in depth."
+    },
+    "ja": {
+      "background": "李宗文が1604年に建てた別堂です。庭に向く開放的な造りと、縁側に落ちる軒の影を見ましょう。",
+      "walk": "霞鶩亭キルから入口へ。通れる場所で正面と側面を見て戻ります。",
+      "photo": "庭の外や公開範囲から角を斜めに撮り、軒と縁側の奥行きを出します。"
+    },
+    "ko": {
+      "background": "이종문이 1604년에 지은 별당입니다. 마당 쪽으로 열린 공간과 처마 그림자가 드리운 툇마루를 살펴보세요.",
+      "walk": "하목정길에서 입구로 접근해 통행 가능한 곳에서 정면과 옆면을 본 뒤 돌아오세요.",
+      "photo": "뜰 밖이나 공개된 곳에서 건물 모서리를 비스듬히 담아 처마와 툇마루의 깊이를 보여 주세요."
+    }
+  },
+  "dalseong-samgaheon-gotaek": {
+    "zh": {
+      "background": "三可轩由18世纪的茅屋发展而来。外部可对照院墙、瓦屋与树木，读出宅院和巷道之间的层次。",
+      "walk": "由妙里村道到古宅外侧，沿公共巷道看墙与屋顶，再回村口。",
+      "photo": "隔着巷道取院墙和瓦顶，保持民居门前通行空间。"
+    },
+    "en": {
+      "background": "Samgaheon grew out of an eighteenth-century thatched dwelling. Compare the compound wall, tiled roofs and trees to read the transition from lane to residence.",
+      "walk": "Approach through Myo-ri, view the walls and roofs from public lanes and walk back toward the village entrance.",
+      "photo": "Frame the wall and roof across the lane, keeping residential entrances clear."
+    },
+    "ja": {
+      "background": "18世紀の茅葺き住居から発展した古宅です。塀と瓦屋根、樹木を見比べると路地から屋敷への奥行きが見えます。",
+      "walk": "妙里の村道から外周へ。公道で塀と屋根を見て村の入口へ戻ります。",
+      "photo": "路地越しに塀と瓦を撮り、住居の入口を塞がないようにします。"
+    },
+    "ko": {
+      "background": "18세기 초가에서 발전한 고택입니다. 담과 기와지붕, 나무를 함께 보면 골목에서 집 안쪽으로 이어지는 공간감을 느낄 수 있습니다.",
+      "walk": "묘리 마을길로 접근해 공용 골목에서 담과 지붕을 보고 마을 입구로 돌아오세요.",
+      "photo": "골목 건너에서 담과 기와를 담고 주민 출입구는 비워 두세요."
+    }
+  },
+  "dalseong-taegojeong": {
+    "zh": {
+      "background": "太古亭的营建与朴彭年家族有关，始建可追溯至1479年。看亭堂的木构立面与相邻院墙如何形成一个连续的古迹街景。",
+      "walk": "从六臣祠街步行到亭前，沿开放路线看亭和周边院墙，再回街口。",
+      "photo": "由亭前稍侧位置拍木柱和地台，让亭旁墙线保留在画面里。"
+    },
+    "en": {
+      "background": "Dating to 1479, Taegojeong is associated with the family of Bak Paeng-nyeon. Its timber façade and neighbouring walls form a continuous heritage streetscape.",
+      "walk": "Walk in from Yuksinsa-gil, see the pavilion and surrounding walls along the open path, then return to the street.",
+      "photo": "Frame the columns and platform slightly from the side, including the line of the adjoining wall."
+    },
+    "ja": {
+      "background": "1479年にさかのぼり、朴彭年の一族にゆかりのある亭です。木造の正面と隣の塀が連なる歴史景観を見てみましょう。",
+      "walk": "六臣祠キルから亭の前へ。公開路から亭と周りの塀を見て通りへ戻ります。",
+      "photo": "亭の斜め前から柱と床を撮り、隣の塀の線も入れます。"
+    },
+    "ko": {
+      "background": "1479년으로 거슬러 올라가는 박팽년 가문의 정자입니다. 목조 정면과 이웃 담장이 이어지는 옛 거리 모습을 살펴보세요.",
+      "walk": "육신사길에서 정자 앞까지 걸어 공개 동선을 따라 정자와 담을 보고 돌아오세요.",
+      "photo": "정자 앞에서 조금 비켜 기둥과 마루를 찍고 옆 담장 선도 넣으세요."
+    }
+  },
+  "nokdongseowon": {
+    "zh": {
+      "background": "鹿洞书院于1791年初建，纪念金忠善。院落与殿堂有助于理解书院的纪念功能，邻近友好馆则提供人物与交流背景。",
+      "walk": "从友鹿街到书院前院，沿访客通道看殿堂，再步行到友好馆。",
+      "photo": "从前院正面拍堂屋，把木柱与石台基一起留在画面里。"
+    },
+    "en": {
+      "background": "First built in 1791, Nokdongseowon honours Kim Chung-seon. Its court and halls show its commemorative role, while the adjacent Friendship Center explains the wider story.",
+      "walk": "Enter the front court from Urok-gil, view the halls from the visitor path and walk next door to the Friendship Center.",
+      "photo": "Frame the hall head-on from the front court to include both the timber columns and stone base."
+    },
+    "ja": {
+      "background": "1791年に初めて建てられ、金忠善を祀る書院です。庭と堂で顕彰の場を見て、隣の友好館で人物と交流の背景を学べます。",
+      "walk": "友鹿キルから前庭へ入り、見学路から堂を見て友好館まで歩きます。",
+      "photo": "前庭から堂を正面に撮り、木柱と石の基壇を入れます。"
+    },
+    "ko": {
+      "background": "1791년에 처음 세워 김충선을 기리는 서원입니다. 마당과 전각에서 기념 공간을 보고 옆 우호관에서 인물과 교류의 배경을 살펴볼 수 있습니다.",
+      "walk": "우록길에서 앞마당으로 들어가 관람 동선에서 전각을 보고 우호관까지 걸어가세요.",
+      "photo": "앞마당 정면에서 전각의 나무 기둥과 돌기단을 함께 담으세요."
+    }
+  },
+  "dalseong-haniruhogwan": {
+    "zh": {
+      "background": "友好馆以金忠善与韩日交流为主题，展陈与旁边的鹿洞书院形成一组。可以先看人物资料，再去书院对照纪念空间。",
+      "walk": "从友鹿街进友好馆，顺展室参观完后沿公共通道步行去书院。",
+      "photo": "从馆前拍友好馆入口和背后的山坡，馆内看拍摄标示。"
+    },
+    "en": {
+      "background": "The centre presents Kim Chung-seon and Korea–Japan exchange beside Nokdongseowon. Read the biographical displays here, then see how the academy commemorates him.",
+      "walk": "Enter from Urok-gil, follow the galleries and take the public path to the academy.",
+      "photo": "Frame the centre’s entrance and wooded slope from outside. Follow any photography signs indoors."
+    },
+    "ja": {
+      "background": "金忠善と韓日交流を紹介し、隣の鹿洞書院と行程を組めます。先に人物資料を読み、書院で顕彰の場を見ましょう。",
+      "walk": "友鹿キルから入館し、展示室を巡って共用通路から書院へ歩きます。",
+      "photo": "館の前から入口と背後の斜面を撮り、館内の撮影表示に従います。"
+    },
+    "ko": {
+      "background": "김충선과 한일 교류를 소개하는 곳으로 옆 녹동서원과 연결해 관람할 수 있습니다. 인물 자료를 먼저 보고 서원에서 기리는 공간을 살펴보세요.",
+      "walk": "우록길에서 들어가 전시실을 둘러본 뒤 공용 길을 따라 서원으로 이동하세요.",
+      "photo": "건물 앞에서 입구와 뒤편 비탈을 함께 찍고 실내에서는 촬영 안내를 확인하세요."
+    }
+  },
+  "wolgwangsubyeongongwon": {
+    "zh": {
+      "background": "公园围绕桃源洞水面组织步行空间。岸边木栈道、倒影和远处山线是主要看点，沿途可比较开阔与贴水的视角。",
+      "walk": "从桃源洞公园入口接岸边步道，走到开阔处后顺原路线返回。",
+      "photo": "以木栈道作前景拍水面和山线，等步行道空出后再取景。"
+    },
+    "en": {
+      "background": "Paths are organised around the water at Dowon-dong. Compare open views with the lower boardwalk perspective, where reflections sit beneath the distant hills.",
+      "walk": "Join the shoreline path at the Dowon-dong park entrance, walk to an open view and retrace your route.",
+      "photo": "Use the boardwalk as foreground for the water and hills once there is room on the path."
+    },
+    "ja": {
+      "background": "桃源洞の水面を囲む公園です。開けた眺めと、水面の反射や山並みが近づく木道からの視点を見比べます。",
+      "walk": "桃源洞の入口から岸辺の道へ。視界の開ける所まで歩いて同じ道を戻ります。",
+      "photo": "通行の切れ間に、木道を手前、水面と山並みを奥に撮ります。"
+    },
+    "ko": {
+      "background": "도원동 물가를 중심으로 산책길이 이어집니다. 트인 전망과 물 가까이의 데크에서 반영과 산줄기가 어떻게 달라 보이는지 비교해 보세요.",
+      "walk": "도원동 공원 입구에서 물가 길로 들어가 시야가 트이는 곳까지 걸었다가 돌아오세요.",
+      "photo": "통행이 뜸할 때 데크를 앞쪽에 두고 물과 산줄기를 담으세요."
+    }
+  },
+  "daeguduryugongwon": {
+    "zh": {
+      "background": "头流公园1977年建园，大片绿地与步道起伏使它适合长距离散步。步行时留意坡地树冠与开敞区域的交替。",
+      "walk": "从头流公园路进园，沿有指示的园路选择一段环线，在出口指示处回到原入口。",
+      "photo": "用坡上的树冠作前景，向开阔处拍公园的层次。"
+    },
+    "en": {
+      "background": "Established in 1977, Duryu Park has broad greens and rolling paths suited to a longer walk. Look for the alternation between wooded slopes and open areas.",
+      "walk": "Enter from Duryugongwon-ro, choose a signed park loop and follow exit signs back to your entrance.",
+      "photo": "Frame the open park beyond a sloping foreground of tree crowns."
+    },
+    "ja": {
+      "background": "1977年開園の広い公園で、起伏のある園路を長めに歩けます。樹冠のある斜面と開けた場所が交互に現れます。",
+      "walk": "頭流公園路から入り、案内のある園路を一周し、出口表示で出発地点へ戻ります。",
+      "photo": "斜面の木々を手前にして、開けた園内の奥行きを撮ります。"
+    },
+    "ko": {
+      "background": "1977년에 조성한 공원으로 넓은 녹지와 굴곡 있는 길에서 긴 산책을 즐길 수 있습니다. 나무가 덮인 비탈과 트인 공간이 번갈아 나타납니다.",
+      "walk": "두류공원로에서 들어가 안내가 있는 순환 길을 고르고 출구 표지를 따라 처음 입구로 돌아오세요.",
+      "photo": "비탈의 나무 윗부분을 앞에 두고 트인 공원 풍경을 찍으세요."
+    }
+  },
+  "daeguapsangongwon": {
+    "zh": {
+      "background": "前山公园覆盖前山、山城山与大德山的北部谷地。沿坡行走能感受到从城市边缘到山林的变化，先选定谷口再决定爬升距离。",
+      "walk": "从前山循环路登山入口入园，沿同一条标记步道走到计划折返点，再下山。",
+      "photo": "从步道开口拍谷地与城市的交界，取景时留在步道内。"
+    },
+    "en": {
+      "background": "Apsan Park covers northern valleys below Apsan, Sanseongsan and Daedeoksan. The route moves from the urban edge into woodland, so choose your valley before deciding how far to climb.",
+      "walk": "Enter from Apsansunhwan-ro, follow one marked path to your turnaround point and descend the same way.",
+      "photo": "Frame the meeting of valley and city from a clear opening on the path."
+    },
+    "ja": {
+      "background": "前山、山城山、大徳山の北側の谷に広がる公園です。街の縁から山林へ変わるので、谷の入口を選んでから登る距離を決めましょう。",
+      "walk": "前山循環路の登山口から標識のある道を進み、予定の地点で同じ道を戻ります。",
+      "photo": "道の視界が開ける所から谷と街の境目を撮ります。"
+    },
+    "ko": {
+      "background": "앞산·산성산·대덕산 북쪽 골짜기에 걸친 공원입니다. 도심 가장자리에서 숲으로 경관이 바뀌니 골짜기 입구를 먼저 고르고 오를 거리를 정하세요.",
+      "walk": "앞산순환로 들머리에서 표시된 길을 따라 예정 지점까지 갔다가 같은 길로 내려오세요.",
+      "photo": "탐방로에서 시야가 열린 곳을 골라 골짜기와 도시가 만나는 모습을 담으세요."
+    }
+  },
+  "daegu-gyesandongseongdang": {
+    "zh": {
+      "background": "桂山圣堂是大邱总教区的共同主教座堂之一。街道上最容易辨认砖砌立面、尖拱与双塔，观察窗洞与塔体的竖向构图。",
+      "walk": "从西城路到正面先看双塔，再沿公共人行道略移到侧面，最后回正门方向。",
+      "photo": "在正面人行道取对称构图，或退到斜对面拍立面与侧墙。"
+    },
+    "en": {
+      "background": "Gyesan is a co-cathedral of the Daegu archdiocese. From the street, look for the brick façade, pointed arches and twin towers, and notice the strong vertical rhythm of windows and spires.",
+      "walk": "Approach from Seoseong-ro, see the towers head-on, then move along the public sidewalk for a side view before returning to the entrance.",
+      "photo": "Use a centred composition at the front or step back diagonally for a view of the façade and side wall."
+    },
+    "ja": {
+      "background": "大邱大教区の共同司教座聖堂です。通りかられんがの正面、尖頭アーチ、双塔を見て、窓と塔の縦の構成に注目します。",
+      "walk": "西城路から正面の双塔を見て、公道を少し横へ移動し側面を見た後、正面へ戻ります。",
+      "photo": "正面の歩道から左右対称に撮るか、斜め向かいから正面と側壁を入れます。"
+    },
+    "ko": {
+      "background": "대구대교구의 공동 주교좌성당입니다. 거리에서 벽돌 정면과 뾰족 아치, 두 탑을 보고 창과 첨탑이 만드는 세로 구도를 살펴보세요.",
+      "walk": "서성로에서 먼저 정면의 두 탑을 보고 공용 보도로 옆면을 본 뒤 정문 방향으로 돌아오세요.",
+      "photo": "정면 보도에서는 대칭으로, 비스듬한 맞은편에서는 정면과 옆벽을 함께 찍으세요."
+    }
+  }
+}

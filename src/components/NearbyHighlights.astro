@@ -1,0 +1,33 @@
+---
+import { getLangFromUrl } from '../i18n/ui';
+import { nearby, nearbyPath, places, type NearbyLang } from '../i18n/nearby';
+import { guideLabels } from '../i18n/nearby-guide';
+
+const lang = getLangFromUrl(Astro.url) as NearbyLang;
+const labels = nearby[lang];
+const nearbyUrl = `/${lang}/${nearbyPath()}/`;
+const featuredSlugs = [
+  'songhaeginyeomgwan-seonbicheheomgwan',
+  'mabijeong-byeokhwamaeul',
+  'samunjinnaruteo',
+];
+const featured = places.filter(place => featuredSlugs.includes(place.slug));
+---
+
+<section id="nearby" class="section-padding" style="background: var(--bg-secondary);">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3">{labels.title}</h2>
+    <p class="mb-6" style="color: var(--text-secondary);">{guideLabels[lang].homeIntro}</p>
+    <ul class="grid gap-5 sm:grid-cols-3">
+      {featured.map(place => (
+        <li class="rounded-xl overflow-hidden border" style="border-color: var(--border-color); background: var(--card-bg);">
+          <a class="block hover:opacity-80" href={`/${lang}/${nearbyPath(place.slug)}/`}>
+            <img class="aspect-video w-full object-cover" src={place.image} alt={place.text[lang].name} width="640" height="360" loading="lazy" decoding="async" />
+            <h3 class="font-display text-lg font-semibold p-4">{place.text[lang].name}</h3>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-6"><a class="underline font-semibold" href={nearbyUrl}>{labels.more}</a></p>
+  </div>
+</section>
