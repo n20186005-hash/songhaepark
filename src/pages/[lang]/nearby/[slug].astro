@@ -177,6 +177,7 @@ const structuredData = {
     </section>
     <section id="arrival">
       <h2 class="font-display text-2xl font-semibold mb-3">{v.arrival}</h2>
+      {lang !== 'en' && lang !== 'ko' && <p class="mb-1">{v.koAddress}</p>}
       <p class="font-medium" lang={lang === 'en' ? 'en' : 'ko'}>{address}</p>
       {lang === 'en' && <p class="mt-2">{v.koAddress} · <span lang="ko">{place.address}</span></p>}
       <p class="mt-2">{v.carry}</p>

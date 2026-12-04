@@ -101,7 +101,7 @@ export const visitDetails: Partial<Record<string, {
     source: 'https://www.law.go.kr/LSW/ordinInfoP.do?ordinSeq=2121019',
   },
   gungnipdaegugwahakgwan: {
-    hours: { zh: '09:30–17:30，16:30 停止入场。周一、元旦、春节与中秋节休馆；周一逢公休日顺延。', en: '09:30–17:30, last admission 16:30. Closed Mondays, January 1, Lunar New Year and Chuseok. Monday public holiday closures move to the next day.', ja: '09:30–17:30、最終入館16:30。月曜、1月1日、旧正月、秋夕は休館。月曜が祝日の場合は翌日休館。', ko: '09:30–17:30, 입장 마감 16:30. 월요일과 1월 1일, 설날, 추석 휴관. 월요일이 공휴일이면 다음 날 휴관합니다.' },
+    hours: { zh: '09:30–17:30，16:30 停止入场。周一、元旦、春节与中秋节休馆；周一逢公休日则改为次日休馆。', en: '09:30–17:30, last admission 16:30. Closed Mondays, January 1, Lunar New Year and Chuseok. Monday public holiday closures move to the next day.', ja: '09:30–17:30、最終入館16:30。月曜、1月1日、旧正月、秋夕は休館。月曜が祝日の場合は翌日休館。', ko: '09:30–17:30, 입장 마감 16:30. 월요일과 1월 1일, 설날, 추석 휴관. 월요일이 공휴일이면 다음 날 휴관합니다.' },
     admission: { zh: '常设展、天象馆和 4D 影厅分别计费，可按馆方票价表选择。', en: 'Permanent exhibitions, the planetarium and the 4D theatre have separate prices. Use the venue’s price table to plan tickets.', ja: '常設展示、プラネタリウム、4Dシアターは料金が別です。館の料金表で選びます。', ko: '상설전시관, 천체투영관, 4D영상관 요금이 다르니 관람료 표에서 선택하세요.' },
     source: 'https://old.dnsm.or.kr/tourGuide/tourGuide.do?menu_code=010000',
   },
@@ -179,15 +179,15 @@ export function rulesFor(slug: string, lang: NearbyLang) {
 }
 
 const photoAttribution = {
-  zh: { organization: '韩国观光公社', type: '类型' },
-  en: { organization: 'Korea Tourism Organization', type: 'Type' },
-  ja: { organization: '韓国観光公社', type: 'タイプ' },
-  ko: { organization: '한국관광공사', type: '유형' },
+  zh: { organization: '韩国观光公社', type: '类型', restriction: '禁止改作' },
+  en: { organization: 'Korea Tourism Organization', type: 'Type', restriction: 'no modifications' },
+  ja: { organization: '韓国観光公社', type: 'タイプ', restriction: '改変禁止' },
+  ko: { organization: '한국관광공사', type: '유형', restriction: '변경 금지' },
 };
 
 export function photoCreditFor(credit: string, lang: NearbyLang) {
   const match = /^Korea Tourism Organization · KOGL Type ([13])/.exec(credit);
   if (!match) return credit;
-  const { organization, type } = photoAttribution[lang];
-  return `${organization} · KOGL ${type} ${match[1]}`;
+  const { organization, type, restriction } = photoAttribution[lang];
+  return `${organization} · KOGL ${type} ${match[1]}${credit.includes('no changes allowed') ? ` · ${restriction}` : ''}`;
 }

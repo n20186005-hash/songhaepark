@@ -18,6 +18,7 @@
   },
   "common": {
     "changeLanguage": "언어 변경",
+    "toggleMenu": "메뉴 열기 또는 닫기",
     "toggleTheme": "테마 전환"
   },
   "nonprofitBanner": {

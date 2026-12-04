@@ -22,7 +22,7 @@ const labels = nearby[lang];
             <img class="w-full aspect-video object-cover" src={place.image} alt={place.text[lang].name} loading="lazy" decoding="async" />
             <div class="p-5">
               <h2 class="font-display text-xl font-semibold">{place.text[lang].name}</h2>
-              <p class="mt-2 text-sm" style="color: var(--text-secondary);">{lang === 'en' ? place.addressEn : place.address}</p>
+              <p lang={lang === 'en' ? 'en' : 'ko'} class="mt-2 text-sm" style="color: var(--text-secondary);">{lang === 'en' ? place.addressEn : place.address}</p>
             </div>
           </a>
         </li>

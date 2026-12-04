@@ -18,6 +18,7 @@
   },
   "common": {
     "changeLanguage": "言語を切り替え",
+    "toggleMenu": "メニューを開閉",
     "toggleTheme": "テーマを切り替え"
   },
   "nonprofitBanner": {

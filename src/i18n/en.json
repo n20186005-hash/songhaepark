@@ -18,6 +18,7 @@
   },
   "common": {
     "changeLanguage": "Change language",
+    "toggleMenu": "Toggle menu",
     "toggleTheme": "Toggle theme"
   },
   "nonprofitBanner": {
