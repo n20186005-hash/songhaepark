@@ -11,9 +11,11 @@ interface Props {
   description: string;
   path?: string;
   noindex?: boolean;
+  image?: string;
 }
 
-const { title, description, path = '', noindex = false } = Astro.props;
+const { title, description, path = '', noindex = false, image = '/gallery/songhaepark-1.jpg' } = Astro.props;
+const shareImage = new URL(image, Astro.site).href;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = buildAlternates(path);
@@ -38,8 +40,8 @@ const jsonLd = {
   telephone: '+82-53-668-2000',
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: 35.6425,
-    longitude: 128.4905,
+    latitude: 35.7719209,
+    longitude: 128.4842863,
   },
   openingHoursSpecification: [
     {
@@ -101,11 +103,9 @@ const jsonLd = {
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={ogLocale[lang] ?? lang} />
-    <meta property="og:image" content="https://songhaepark.com/gallery/songhaepark-1.jpg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content={shareImage} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://songhaepark.com/gallery/songhaepark-1.jpg" />
+    <meta name="twitter:image" content={shareImage} />
 
     <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXX" />
     <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
@@ -120,8 +120,8 @@ const jsonLd = {
       gtag('config', 'G-HXM22WWPKP');
     </script>
 
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>
+    {!path && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>}
+    {!path && <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>}
 
     <script is:inline>
       (function () {

@@ -1,0 +1,120 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { languagesList } from '../../../i18n/ui';
+import { closestPlaces, nearby, nearbyPath, operators, placeMap, places } from '../../../i18n/nearby';
+import type { Place } from '../../../i18n/nearby';
+
+export function getStaticPaths() {
+  return languagesList.flatMap(lang => places.map(place => ({
+    params: { lang, slug: place.slug },
+    props: { place },
+  })));
+}
+
+const { lang } = Astro.params;
+const { place } = Astro.props as { place: Place };
+const labels = nearby[lang];
+const { name, guide } = place.text[lang];
+const address = lang === 'en' ? place.addressEn : place.address;
+const map = placeMap(place);
+const directions = new URL('https://www.google.com/maps/dir/');
+directions.search = new URLSearchParams({
+  api: '1',
+  origin: '35.7719209,128.4842863',
+  destination: place.coordinates.join(','),
+}).toString();
+const path = nearbyPath(place.slug);
+const operator = operators[place.slug]?.[lang];
+const operatorSource = place.slug === 'songhaeginyeomgwan-seonbicheheomgwan'
+  ? 'https://council.dalseong.go.kr/mnts/asvr/cnts/utl/FileDownload.php?params=c1FQeEJKclVUY1gzMk5Mcm1XVlJudz09#page=89'
+  : place.website ? `https://${place.website}/` : undefined;
+const hours = place.hours === 'always' ? labels.always : place.hours;
+const facts = [
+  [labels.address, address],
+  [labels.operator, operator],
+  [labels.hours, [hours, place.closed && labels.closed].filter(Boolean).join(' · ')],
+  [labels.fee, place.free && labels.free],
+  [labels.phone, place.phone],
+].filter(([, value]) => value);
+const faq = [
+  [labels.where, address],
+  [labels.when, labels.whenAnswer],
+  [labels.bus, labels.transit],
+  [labels.reviewsQuestion, labels.readReviews],
+  [labels.next, labels.nextAnswer],
+];
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  name,
+  description: guide,
+  image: new URL(place.image, Astro.site).href,
+  url: Astro.url.href,
+  address: { '@type': 'PostalAddress', streetAddress: place.address, addressCountry: 'KR' },
+  geo: { '@type': 'GeoCoordinates', latitude: place.coordinates[0], longitude: place.coordinates[1] },
+  hasMap: map,
+  ...(place.free ? { isAccessibleForFree: true } : {}),
+};
+---
+
+<BaseLayout title={`${name} | ${labels.title}`} description={guide} path={path} image={place.image}>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(structuredData)}></script>
+  <article class="section-padding max-w-4xl mx-auto px-4 space-y-10">
+    <div>
+      <a class="underline" href={`/${lang}/nearby/`}>{labels.title}</a>
+      <h1 class="font-display text-4xl sm:text-5xl font-semibold mt-4 mb-4">{name}</h1>
+      <p class="text-lg" style="color: var(--text-secondary);">{guide}</p>
+      <p class="mt-3"><a class="underline" href={map}>{labels.map}</a>{hours && ` · ${hours}`}</p>
+    </div>
+    <figure>
+      <img class="w-full aspect-video object-contain rounded-xl" style="background: var(--bg-secondary);" src={place.image} alt={name} fetchpriority="high" decoding="async" />
+      <figcaption class="mt-2 text-sm" style="color: var(--text-secondary);">{labels.photo} · {place.photoCredit}</figcaption>
+    </figure>
+    <section>
+      <h2 class="font-display text-2xl font-semibold mb-4">{labels.info}</h2>
+      <dl class="rounded-xl border divide-y" style="border-color: var(--border-color);">
+        {facts.map(([label, value]) => (
+          <div class="grid gap-1 sm:grid-cols-[10rem_1fr] p-3" style="border-color: var(--border-color);">
+            <dt class="font-semibold">{label}</dt>
+            <dd>{label === labels.operator && operatorSource
+              ? <a class="underline" href={operatorSource}>{value}</a>
+              : value}</dd>
+          </div>
+        ))}
+      </dl>
+      <p class="mt-3 flex flex-wrap gap-4">
+        {place.website && <a class="underline" href={`https://${place.website}/`}>{labels.website}</a>}
+        <a class="underline" href={place.source}>{labels.source}</a>
+      </p>
+    </section>
+    <section>
+      <h2 class="font-display text-2xl font-semibold mb-3">{labels.route}</h2>
+      <p>{labels.transit}</p>
+      <p class="mt-3 flex flex-wrap gap-4"><a class="underline" href={map}>{labels.map}</a><a class="underline" href={directions.href}>{labels.directions}</a></p>
+    </section>
+    <section>
+      <h2 class="font-display text-2xl font-semibold mb-3">{labels.reviews}</h2>
+      <a class="underline" href={map}>{labels.readReviews}</a>
+    </section>
+    <section>
+      <h2 class="font-display text-2xl font-semibold mb-3">{labels.faq}</h2>
+      {faq.map(([question, answer], index) => (
+        <details class="border-b py-3" style="border-color: var(--border-color);">
+          <summary class="cursor-pointer font-semibold">{question}</summary>
+          <p class="mt-2">{index === 3 ? <a class="underline" href={map}>{answer}</a> : answer}</p>
+        </details>
+      ))}
+    </section>
+    <section>
+      <h2 class="font-display text-2xl font-semibold mb-3">{labels.more}</h2>
+      <ul class="grid gap-3 sm:grid-cols-3 mb-4">
+        {closestPlaces(place).map(next => (
+          <li class="rounded-lg border p-4" style="border-color: var(--border-color);">
+            <a class="underline" href={`/${lang}/${nearbyPath(next.slug)}/`}>{next.text[lang].name}</a>
+          </li>
+        ))}
+      </ul>
+      <a class="underline" href={`/${lang}/nearby/`}>{labels.title}</a>
+    </section>
+  </article>
+</BaseLayout>

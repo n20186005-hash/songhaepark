@@ -1,10 +1,11 @@
 ---
+import { nearbyNav, type NearbyLang } from '../i18n/nearby';
 import { getI18n, languagesList, languages } from '../i18n/ui';
 
 const { lang, t, messages } = getI18n(Astro.url);
 const h = messages.header;
 const common = messages.common;
-const currentPath = Astro.url.pathname;
+const nearbyLabel = nearbyNav[lang as NearbyLang];
 
 // keep the same page route (e.g. /es/privacy-policy) when switching language
 const pageSeg = Astro.url.pathname.split('/').filter(Boolean).slice(1).join('/');
@@ -25,6 +26,7 @@ const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}/` : `/${l}/`);
       <a href={`/${lang}/#reviews`} class="hover:opacity-70" set:html={h.reviews}></a>
       <a href={`/${lang}/#faq`} class="hover:opacity-70" set:html={h.faq}></a>
       <a href={`/${lang}/#map`} class="hover:opacity-70" set:html={h.map}></a>
+      <a href={`/${lang}/nearby/`} class="hover:opacity-70">{nearbyLabel}</a>
     </nav>
 
     <div class="flex items-center gap-2 sm:gap-3">
@@ -64,6 +66,7 @@ const switchTo = (l: string) => (pageSeg ? `/${l}/${pageSeg}/` : `/${l}/`);
       <a href={`/${lang}/#reviews`} class="rounded-lg px-3 py-2 border hover:opacity-80" style="border-color: var(--border-color);" set:html={h.reviews}></a>
       <a href={`/${lang}/#faq`} class="rounded-lg px-3 py-2 border hover:opacity-80" style="border-color: var(--border-color);" set:html={h.faq}></a>
       <a href={`/${lang}/#map`} class="rounded-lg px-3 py-2 border hover:opacity-80" style="border-color: var(--border-color);" set:html={h.map}></a>
+      <a href={`/${lang}/nearby/`} class="rounded-lg px-3 py-2 border hover:opacity-80" style="border-color: var(--border-color);">{nearbyLabel}</a>
     </nav>
 
     <div class="mt-4 pt-4 border-t" style="border-color: var(--border-color);">
