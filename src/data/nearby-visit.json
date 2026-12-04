@@ -1,0 +1,808 @@
+{
+  "songhaeginyeomgwan-seonbicheheomgwan": {
+    "zh": {
+      "tagline": "宋海的荧屏生涯与玉渊池",
+      "highlights": "影像展厅、主持生涯实物、外墙肖像",
+      "question": "下雨时怎么安排？",
+      "answer": "先把时间留给馆内影像和遗物，雨停后再走湖边；纪念馆与湖边步道各自安排时间。"
+    },
+    "en": {
+      "tagline": "Song Hae’s broadcasting career beside Okyeonji",
+      "highlights": "Broadcast footage, personal items and the façade portrait",
+      "question": "What should I do here on a rainy day?",
+      "answer": "Start with the footage and objects indoors. Save the lakeside walk for a break in the rain."
+    },
+    "ja": {
+      "tagline": "玉淵池のほとりでたどるソンヘの放送人生",
+      "highlights": "放送映像、愛用品、外壁の肖像",
+      "question": "雨の日はどう回りますか？",
+      "answer": "館内で映像と遺品を先に見て、雨が上がってから池のほとりを歩きます。"
+    },
+    "ko": {
+      "tagline": "옥연지 곁에서 만나는 송해의 방송 인생",
+      "highlights": "방송 영상, 유품, 외벽 초상",
+      "question": "비 오는 날에는 어떻게 둘러보나요?",
+      "answer": "실내 영상과 유품을 먼저 보고 비가 그치면 호숫가로 나가세요."
+    }
+  },
+  "yongyeonsa": {
+    "zh": {
+      "tagline": "玉浦山谷里的桐华寺末寺",
+      "highlights": "山谷参道、石阶与木构殿堂",
+      "question": "只想短停，走到哪里合适？",
+      "answer": "走到能同时看到石阶和殿堂的位置，再沿参道折返，免去继续上坡的路程。"
+    },
+    "en": {
+      "tagline": "A Donghwasa affiliate in an Okpo valley",
+      "highlights": "Valley approach, stone steps and timber halls",
+      "question": "Where can I turn back on a short visit?",
+      "answer": "Turn back once the stone steps and halls are both in view to keep the uphill walk short."
+    },
+    "ja": {
+      "tagline": "玉浦の谷にある桐華寺の末寺",
+      "highlights": "谷の参道、石段、木造の堂",
+      "question": "短時間ならどこで折り返しますか？",
+      "answer": "石段と堂を一緒に見渡せる所で参道を引き返すと、坂道を短くできます。"
+    },
+    "ko": {
+      "tagline": "옥포 골짜기에 자리한 동화사의 말사",
+      "highlights": "골짜기 참배길, 돌계단, 목조 전각",
+      "question": "짧게 보려면 어디에서 돌아오나요?",
+      "answer": "돌계단과 전각이 함께 보이는 곳에서 돌아오면 오르막을 짧게 걸을 수 있습니다."
+    }
+  },
+  "mabijeong-byeokhwamaeul": {
+    "zh": {
+      "tagline": "沿土墙读马飞亭的农家生活",
+      "highlights": "老巷、土墙壁画、农具与田间题材",
+      "question": "所有壁画都要走支巷才看得到吗？",
+      "answer": "先走主巷就能看多幅壁画。带孩子或时间紧时，选一条开放支巷后回主路即可。"
+    },
+    "en": {
+      "tagline": "Farming life painted along Mabijeong’s lanes",
+      "highlights": "Village alleys, earthen walls and farming scenes",
+      "question": "Do I need to follow every side lane?",
+      "answer": "Start with the murals on the main lane. With children or limited time, add one public side lane and return to the main route."
+    },
+    "ja": {
+      "tagline": "土壁の絵で読む馬飛亭の農村生活",
+      "highlights": "路地、土壁の壁画、農具や畑の絵",
+      "question": "脇道をすべて回る必要はありますか？",
+      "answer": "主路地にも壁画があります。子連れや短時間の訪問では公開の脇道を一本選び、主路地へ戻ります。"
+    },
+    "ko": {
+      "tagline": "흙담 벽화로 읽는 마비정 농촌 생활",
+      "highlights": "골목, 흙담 벽화, 농기구와 밭일 그림",
+      "question": "샛길을 모두 걸어야 하나요?",
+      "answer": "큰 골목에서도 여러 벽화를 볼 수 있습니다. 아이와 함께라면 열린 샛길 하나를 더 보고 돌아오세요."
+    }
+  },
+  "nampyeongmunssibollisegeoji": {
+    "zh": {
+      "tagline": "仁兴巷道里的文氏聚居地",
+      "highlights": "成排瓦屋、规整宅地、公共巷道",
+      "question": "可以走进开着门的院落吗？",
+      "answer": "沿公共巷道欣赏建筑。开着的住家大门也应留给居民，有对外开放标识再进入。"
+    },
+    "en": {
+      "tagline": "A living clan village along the Inheung lanes",
+      "highlights": "Tiled roofs, regular plots and public lanes",
+      "question": "Can I enter a courtyard if the gate is open?",
+      "answer": "Stay on the public lanes unless an entrance is marked for visitors. An open residential gate still leads to a home."
+    },
+    "ja": {
+      "tagline": "仁興の路地に残る文氏の集落",
+      "highlights": "瓦屋根の列、整った区画、公道",
+      "question": "門が開いている庭には入れますか？",
+      "answer": "公道から建物を見ます。門が開いていても、公開表示のある場合に限って入りましょう。"
+    },
+    "ko": {
+      "tagline": "인흥 골목에 남아 있는 문씨 집성촌",
+      "highlights": "이어지는 기와지붕, 반듯한 필지, 공용 골목",
+      "question": "대문이 열려 있으면 마당에 들어가도 되나요?",
+      "answer": "공용 골목에서 건물을 보세요. 대문이 열려 있어도 관람 안내가 있는 곳만 들어갑니다."
+    }
+  },
+  "hwawondongsan": {
+    "zh": {
+      "tagline": "登花园公园看洛东江与琴湖江",
+      "highlights": "树荫坡道、两条水道、邻近渡口",
+      "question": "公园和渡口先去哪个？",
+      "answer": "先从公园上坡看两条江，再下到渡口看近处河面，同一趟能看到两个高度的江景。"
+    },
+    "en": {
+      "tagline": "Two rivers from the hillside at Hwawon",
+      "highlights": "Wooded slopes, two waterways and the nearby ferry landing",
+      "question": "Should I see the park or the ferry landing first?",
+      "answer": "Climb the park first for views of both rivers, then go down to the landing for a closer view of the water."
+    },
+    "ja": {
+      "tagline": "花園公園の高台から見る洛東江と琴湖江",
+      "highlights": "木陰の坂道、二つの川、近くの渡し場",
+      "question": "公園と渡し場はどちらを先に見ますか？",
+      "answer": "公園を先に上って二つの川を眺め、渡し場に下りて水面を近くから見ます。"
+    },
+    "ko": {
+      "tagline": "화원동산 언덕에서 보는 낙동강과 금호강",
+      "highlights": "나무 그늘 비탈길, 두 물길, 가까운 나루",
+      "question": "공원과 나루 중 어디부터 가나요?",
+      "answer": "공원 언덕에서 두 강을 먼저 보고 나루로 내려가 가까이에서 물을 바라보세요."
+    }
+  },
+  "samunjinnaruteo": {
+    "zh": {
+      "tagline": "从沙门津的江岸读大邱水运史",
+      "highlights": "旧渡口、船只、江边酒幕村",
+      "question": "不上游船也能怎么玩？",
+      "answer": "在公共岸边看渡口标牌和停靠船只，再走到酒幕村用餐；想乘船时再查当日售票安排。"
+    },
+    "en": {
+      "tagline": "Daegu’s river trade at the Samunjin landing",
+      "highlights": "Historic landing, boats and riverside tavern village",
+      "question": "What can I do without boarding a boat?",
+      "answer": "See the landing sign and boats from the public shore, then walk to the tavern village for a meal. Check the day’s ticket schedule if you decide to sail."
+    },
+    "ja": {
+      "tagline": "沙門津の川辺で見る大邱の水運史",
+      "highlights": "昔の渡し場、船、川辺の酒幕村",
+      "question": "船に乗らなくても楽しめますか？",
+      "answer": "公共の岸から標識や停泊する船を見て、酒幕村で食事を。乗る場合は当日の販売案内を確認します。"
+    },
+    "ko": {
+      "tagline": "사문진 강변에서 읽는 대구 수운의 역사",
+      "highlights": "옛 나루, 배, 강변 주막촌",
+      "question": "배를 타지 않아도 무엇을 할 수 있나요?",
+      "answer": "강가에서 나루 표지와 정박한 배를 보고 주막촌으로 걸어가 식사하세요. 배를 탈 때는 당일 매표 일정을 확인하세요."
+    }
+  },
+  "hwawonjayeonhyuyangnim": {
+    "zh": {
+      "tagline": "沿花园山谷分布的森林小屋",
+      "highlights": "谷地园路、林间住宿、通往龙门寺的山路",
+      "question": "散步和住宿怎么安排？",
+      "answer": "白天从管理入口看开放园路。计划过夜时，先选小屋或住宿楼并预订，再安排当天到达时间。"
+    },
+    "en": {
+      "tagline": "Forest cabins along the Hwawon valley",
+      "highlights": "Valley paths, forest lodgings and the road to Yongmunsa",
+      "question": "How should I plan a walk and an overnight stay?",
+      "answer": "For a day visit, start at the entrance and follow open paths. For an overnight visit, book the cabin or lodge before setting your arrival time."
+    },
+    "ja": {
+      "tagline": "花園の谷沿いに点在する森の小屋",
+      "highlights": "谷の園路、林間の宿泊棟、龍門寺への道",
+      "question": "散歩と宿泊はどう組みますか？",
+      "answer": "日帰りは管理入口から公開の園路へ。泊まるなら小屋か宿泊棟を先に予約し、到着時刻を決めます。"
+    },
+    "ko": {
+      "tagline": "화원 골짜기에 흩어진 숲속의 집",
+      "highlights": "골짜기 산책길, 산림 숙소, 용문사로 오르는 길",
+      "question": "산책과 숙박은 어떻게 계획하나요?",
+      "answer": "당일 방문은 관리 입구에서 열린 길을 걸으세요. 숙박은 숲속의 집이나 숙박동을 먼저 예약하세요."
+    }
+  },
+  "yongmunsa": {
+    "zh": {
+      "tagline": "琵瑟山半坡的彩绘殿堂",
+      "highlights": "山间参道、石阶、殿檐丹青",
+      "question": "可以和花园休养林同一天去吗？",
+      "answer": "两处都在花园休养林路一带。分别导航到两个入口，并给寺院进山坡路留足时间。"
+    },
+    "en": {
+      "tagline": "Painted temple halls on Biseulsan’s slope",
+      "highlights": "Hillside approach, stone steps and painted eaves",
+      "question": "Can I visit Hwawon Recreational Forest the same day?",
+      "answer": "Both sites are along Hwawonhyuyangnim-gil. Navigate to each entrance separately and allow time for the temple’s uphill approach."
+    },
+    "ja": {
+      "tagline": "琵瑟山中腹に建つ彩色の堂",
+      "highlights": "坂の参道、石段、軒の丹青",
+      "question": "花園自然休養林と同日に回れますか？",
+      "answer": "どちらも花園休養林キル沿いです。それぞれの入口を指定し、寺への上りに余裕を取ります。"
+    },
+    "ko": {
+      "tagline": "비슬산 중턱에 놓인 단청 전각",
+      "highlights": "산길, 돌계단, 처마의 단청",
+      "question": "화원자연휴양림과 같은 날 갈 수 있나요?",
+      "answer": "두 곳 모두 화원휴양림길 쪽에 있습니다. 각각의 입구를 목적지로 잡고 절로 오르는 시간을 남겨 두세요."
+    }
+  },
+  "hwawonsijang": {
+    "zh": {
+      "tagline": "花园邑的五日集与常设商铺",
+      "highlights": "遮棚通道、赶集摊位、地方熟食",
+      "question": "哪天能赶上五日集？",
+      "answer": "每月逢 1、6、11、16、21、26 日赶集。其他日子可走常设商铺通道。"
+    },
+    "en": {
+      "tagline": "Hwawon’s permanent shops and five-day market",
+      "highlights": "Covered aisle, market stalls and prepared foods",
+      "question": "When does the five-day market take place?",
+      "answer": "Market days fall on the 1st, 6th, 11th, 16th, 21st and 26th. On other days, visit the permanent shops."
+    },
+    "ja": {
+      "tagline": "花園邑の常設店と五日市",
+      "highlights": "屋根付き通路、露店、惣菜",
+      "question": "五日市は何日に立ちますか？",
+      "answer": "毎月1・6・11・16・21・26日です。ほかの日は常設店を見て回れます。"
+    },
+    "ko": {
+      "tagline": "화원읍의 상설 상점과 오일장",
+      "highlights": "지붕 있는 통로, 장날 좌판, 먹거리",
+      "question": "오일장은 언제 열리나요?",
+      "answer": "매달 1·6·11·16·21·26일에 장이 섭니다. 다른 날에는 상설 상점을 둘러보세요."
+    }
+  },
+  "biseulsan-yugasa": {
+    "zh": {
+      "tagline": "琵瑟山西麓的新罗古寺",
+      "highlights": "层层石阶、木构殿堂、前院",
+      "question": "参观寺院必须安排登山吗？",
+      "answer": "可以只走前院、石阶和殿堂。打算继续登山时，再单独规划登山口、用时与回程。"
+    },
+    "en": {
+      "tagline": "A Silla-era temple on Biseulsan’s western slope",
+      "highlights": "Tiered steps, timber halls and a front court",
+      "question": "Do I need to hike to visit the temple?",
+      "answer": "The court, steps and halls can form a short visit on their own. Plan a separate trailhead and return time if you want a longer hike."
+    },
+    "ja": {
+      "tagline": "琵瑟山西麓の新羅ゆかりの寺",
+      "highlights": "段をなす石段、木造の堂、前庭",
+      "question": "寺を訪ねるには登山が必要ですか？",
+      "answer": "前庭、石段、堂だけでも回れます。さらに登るなら登山口と下山時刻を別に決めます。"
+    },
+    "ko": {
+      "tagline": "비슬산 서쪽 기슭의 신라 사찰",
+      "highlights": "층층이 놓인 계단, 목조 전각, 앞마당",
+      "question": "절을 보려면 산행까지 해야 하나요?",
+      "answer": "앞마당과 돌계단, 전각만 돌아봐도 됩니다. 산행을 더한다면 들머리와 돌아올 시각을 따로 정하세요."
+    }
+  },
+  "biseulsangullipgongwon": {
+    "zh": {
+      "tagline": "从林道登向琵瑟山的杜鹃坡",
+      "highlights": "山脊、林段、春季杜鹃群落",
+      "question": "地图上的公园位置就是登山口吗？",
+      "answer": "公园覆盖整片山地。出发前按要走的路线另选登山口，并把同一个入口设为返程点。"
+    },
+    "en": {
+      "tagline": "From Biseulsan’s woods to its azalea slopes",
+      "highlights": "Ridge views, woodland and spring azalea slopes",
+      "question": "Is the park’s map pin the trailhead?",
+      "answer": "The park covers a large mountain area. Select the trailhead for your chosen route and save that entrance as your return point."
+    },
+    "ja": {
+      "tagline": "林道からツツジの斜面へ上る琵瑟山",
+      "highlights": "稜線、林間、春のツツジ群落",
+      "question": "地図の公園ピンが登山口ですか？",
+      "answer": "公園は広い山域です。歩く道に合う登山口を選び、同じ入口を帰りの地点として保存します。"
+    },
+    "ko": {
+      "tagline": "숲길에서 참꽃 비탈로 오르는 비슬산",
+      "highlights": "능선 전망, 숲길, 봄 참꽃 군락",
+      "question": "지도에 찍힌 공원 위치가 들머리인가요?",
+      "answer": "공원은 넓은 산지입니다. 걸을 코스의 들머리를 따로 골라 돌아올 장소로 저장하세요."
+    }
+  },
+  "dalseonghwaseokbangmulgwan": {
+    "zh": {
+      "tagline": "在科技城辨认化石与岩石",
+      "highlights": "化石轮廓、岩层说明、玻璃展馆立面",
+      "question": "亲子参观先看什么？",
+      "answer": "先选两件轮廓差别明显的标本一起比对，再用说明牌找生物名称或地层。"
+    },
+    "en": {
+      "tagline": "Fossils and rocks in Daegu Technopolis",
+      "highlights": "Fossil shapes, strata labels and a glass-fronted museum",
+      "question": "Where should families start?",
+      "answer": "Pick two specimens with visibly different shapes, compare them and then read the labels to identify the organisms or strata."
+    },
+    "ja": {
+      "tagline": "テクノポリスで化石と岩石を見比べる",
+      "highlights": "化石の輪郭、地層の解説、ガラスの正面",
+      "question": "親子では何から見ますか？",
+      "answer": "形の違う標本を二つ選んで見比べ、解説から生物や地層を探します。"
+    },
+    "ko": {
+      "tagline": "테크노폴리스에서 보는 화석과 암석",
+      "highlights": "화석의 윤곽, 지층 설명, 유리 외벽",
+      "question": "아이와 무엇부터 보면 좋나요?",
+      "answer": "모양이 뚜렷하게 다른 표본 두 개를 골라 비교한 뒤 설명표로 생물이나 지층을 찾아보세요."
+    }
+  },
+  "gungnipdaegugwahakgwan": {
+    "zh": {
+      "tagline": "把国立科学馆留给半天室内行程",
+      "highlights": "常设展、动手体验、定时场次",
+      "question": "常设展和定时活动怎么排？",
+      "answer": "先记下已预约场次的入场时刻和地点，把自由参观的常设展排进两段时间之间。"
+    },
+    "en": {
+      "tagline": "An indoor outing at Daegu’s national science museum",
+      "highlights": "Permanent exhibitions, hands-on learning and timed sessions",
+      "question": "How do I fit in both exhibitions and timed activities?",
+      "answer": "Save the time and venue for each booked session, then fit the permanent exhibitions into the blocks between them."
+    },
+    "ja": {
+      "tagline": "国立科学館で過ごす屋内の半日",
+      "highlights": "常設展示、体験、時間指定のプログラム",
+      "question": "常設展示と予約体験をどう組みますか？",
+      "answer": "予約枠の時刻と会場を先に押さえ、空き時間に常設展示を回ります。"
+    },
+    "ko": {
+      "tagline": "국립과학관에서 보내는 실내 반나절",
+      "highlights": "상설 전시, 체험, 시간제 프로그램",
+      "question": "상설 전시와 예약 체험은 어떻게 배치하나요?",
+      "answer": "예약한 회차의 시간과 장소를 먼저 적고 사이에 상설 전시 관람을 넣으세요."
+    }
+  },
+  "dalseong-hyeonpung-seokbinggo": {
+    "zh": {
+      "tagline": "草丘下的朝鲜王朝冰库",
+      "highlights": "花岗岩入口、覆土保温结构、低矮草丘",
+      "question": "这站要进冰库内部吗？",
+      "answer": "把它安排成外观停留。由公共通道就能对照入口、覆土和地面高差。"
+    },
+    "en": {
+      "tagline": "A Joseon ice store beneath a grass mound",
+      "highlights": "Granite entry, earthen insulation and a low mound",
+      "question": "Do I need to enter the ice chamber?",
+      "answer": "Plan an exterior stop. The public approach lets you compare the doorway, earth cover and ground levels."
+    },
+    "ja": {
+      "tagline": "草の丘の下に残る朝鮮王朝の氷庫",
+      "highlights": "花崗岩の入口、土の断熱層、低い丘",
+      "question": "氷庫の中へ入る行程ですか？",
+      "answer": "外観を見学します。公道から入口、覆土、地面との段差を見比べられます。"
+    },
+    "ko": {
+      "tagline": "풀 언덕 아래 남은 조선 시대 얼음 창고",
+      "highlights": "화강암 입구, 보온용 덮흙, 낮은 풀 언덕",
+      "question": "얼음 창고 안에 들어가야 하나요?",
+      "answer": "외관 방문으로 계획하세요. 공용 길에서 입구와 덮흙, 지면의 높이 차이를 비교할 수 있습니다."
+    }
+  },
+  "hyeonpunghyanggyo": {
+    "zh": {
+      "tagline": "从院门与庭院读玄风的儒学教育",
+      "highlights": "乡校门墙、讲学空间、祭祀布局",
+      "question": "碰上院门关闭怎么办？",
+      "answer": "在巷道看外墙和大门，之后转去玄风石冰库看另一种朝鲜王朝建筑。"
+    },
+    "en": {
+      "tagline": "Confucian education through Hyeonpung’s gates and courts",
+      "highlights": "School enclosure, teaching spaces and ritual layout",
+      "question": "What if the courtyard gate is closed?",
+      "answer": "See the gate and walls from the lane, then continue to the Hyeonpung ice house for another kind of Joseon architecture."
+    },
+    "ja": {
+      "tagline": "門と庭から玄風の儒学教育をたどる",
+      "highlights": "郷校の門と塀、講学と祭祀の配置",
+      "question": "門が閉まっていたらどうしますか？",
+      "answer": "路地から門と塀を見て、玄風石氷庫でもう一つの朝鮮王朝期の建築を見ます。"
+    },
+    "ko": {
+      "tagline": "문과 마당에서 읽는 현풍의 유학 교육",
+      "highlights": "향교 담과 대문, 강학과 제향 공간",
+      "question": "대문이 닫혀 있으면 어떻게 하나요?",
+      "answer": "골목에서 대문과 담을 살펴본 뒤 현풍 석빙고의 다른 조선 시대 건축을 보세요."
+    }
+  },
+  "dalseongbojeonmangdae": {
+    "zh": {
+      "tagline": "从高处看达城堰与洛东江河道",
+      "highlights": "水堰、两岸地形、高处视野",
+      "question": "带孩子要区分哪些时间？",
+      "answer": "展望区与儿童游乐区有不同的使用时段。计划两处都去时，按较短的游乐时段安排行程。"
+    },
+    "en": {
+      "tagline": "A high view over Dalseong Weir and the Nakdong",
+      "highlights": "The weir, both riverbanks and the elevated view",
+      "question": "What hours should families distinguish?",
+      "answer": "The observatory and children’s play area have different hours. Plan around the play area’s shorter schedule if visiting both."
+    },
+    "ja": {
+      "tagline": "高台から見る達城堰と洛東江の流路",
+      "highlights": "堰、両岸の地形、高所からの展望",
+      "question": "子連れではどの時間に注意しますか？",
+      "answer": "展望施設と子供の遊び場は利用時間が異なります。両方行く日は短い遊び場の時間に合わせます。"
+    },
+    "ko": {
+      "tagline": "높은 곳에서 보는 달성보와 낙동강 물길",
+      "highlights": "보, 양쪽 강둑, 높은 전망",
+      "question": "아이와 갈 때 어떤 시간을 구분해야 하나요?",
+      "answer": "전망대와 어린이 놀이터의 이용 시간이 다릅니다. 둘 다 가려면 놀이터의 짧은 시간에 맞추세요."
+    }
+  },
+  "dalseongnoeulgongwon": {
+    "zh": {
+      "tagline": "洛东江骑行路上的晚霞停留点",
+      "highlights": "河岸、开阔天空、自行车道",
+      "question": "看完晚霞可以走骑行道返回吗？",
+      "answer": "步行走独立的行人空间。天色暗下来前认清出口，拍照也把车道让给骑行者。"
+    },
+    "en": {
+      "tagline": "A sunset stop on the Nakdong cycling corridor",
+      "highlights": "Riverbanks, open sky and riverside cycleway",
+      "question": "Should I walk back on the cycle lane after dusk?",
+      "answer": "Use the pedestrian space and locate your exit before dark. Keep the cycling lane clear when stopping for photos."
+    },
+    "ja": {
+      "tagline": "洛東江の自転車道沿いで夕景を見る",
+      "highlights": "岸辺、広い空、自転車道",
+      "question": "夕景の後は自転車道を歩いて戻れますか？",
+      "answer": "歩行者用スペースを使います。暗くなる前に出口を確認し、撮影で自転車道を塞がないようにします。"
+    },
+    "ko": {
+      "tagline": "낙동강 자전거길에서 만나는 노을 쉼터",
+      "highlights": "강둑, 탁 트인 하늘, 자전거길",
+      "question": "노을을 보고 자전거길로 걸어 나오나요?",
+      "answer": "보행 공간을 이용하세요. 어두워지기 전에 출구를 확인하고 사진을 찍을 때도 자전거길을 비워 두세요."
+    }
+  },
+  "dodongseowon": {
+    "zh": {
+      "tagline": "沿坡走进世界遗产道东书院",
+      "highlights": "讲堂、石台基、祭祀空间",
+      "question": "书院里最值得慢看的位置在哪里？",
+      "answer": "先从前院看院门、讲堂和上方祭祀区的高差，再沿开放参观线路逐层观看。"
+    },
+    "en": {
+      "tagline": "A hillside walk through UNESCO-listed Dodongseowon",
+      "highlights": "Lecture hall, stone platforms and ritual spaces",
+      "question": "Where should I pause to understand the layout?",
+      "answer": "Start in the front court to compare the heights of the gate, lecture hall and ritual area. Then follow the open visitor route uphill."
+    },
+    "ja": {
+      "tagline": "斜面に沿って見る世界遺産の道東書院",
+      "highlights": "講堂、石の基壇、祭祀空間",
+      "question": "どこで足を止めると配置が分かりますか？",
+      "answer": "前庭で門、講堂、上段の祭祀空間の高低差を見てから、見学路を上ります。"
+    },
+    "ko": {
+      "tagline": "비탈을 따라 보는 세계유산 도동서원",
+      "highlights": "강당, 돌기단, 제향 공간",
+      "question": "배치를 보려면 어디에서 멈추면 좋나요?",
+      "answer": "앞마당에서 문과 강당, 위쪽 제향 공간의 높이를 비교한 뒤 공개 관람로를 따라 올라가세요."
+    }
+  },
+  "dalseonggunnakdonggangnepocheubaelli": {
+    "zh": {
+      "tagline": "求智河岸上的房车与自驾露营",
+      "highlights": "河边营位、房车、公共步道",
+      "question": "带帐篷和订房车要选同一种营位吗？",
+      "answer": "预订时先分清自驾营位与房车。两种入住时间不同，到管理入口前把订位信息准备好。"
+    },
+    "en": {
+      "tagline": "Caravan and car camping on Guji’s riverfront",
+      "highlights": "Riverfront pitches, caravans and shared paths",
+      "question": "Do tent campers and caravan guests book the same kind of space?",
+      "answer": "Choose the correct category when booking. Check-in times differ, so have your reservation details ready at the entrance."
+    },
+    "ja": {
+      "tagline": "求智の川辺のキャラバンとオートキャンプ",
+      "highlights": "川辺の区画、キャラバン、共用通路",
+      "question": "テントとキャラバンの予約は同じですか？",
+      "answer": "予約時にオートサイトとキャラバンを区別します。受付時間が異なるので予約情報を準備します。"
+    },
+    "ko": {
+      "tagline": "구지 강변의 카라반과 자동차 야영",
+      "highlights": "강변 야영 자리, 카라반, 공용 길",
+      "question": "텐트와 카라반은 같은 자리를 예약하나요?",
+      "answer": "예약할 때 자동차 야영과 카라반을 구분하세요. 입실 시간이 다르니 예약 정보를 미리 준비하세요."
+    }
+  },
+  "dalseongseupjisaengtaehakseupgwan": {
+    "zh": {
+      "tagline": "先看展览再认识达城湿地",
+      "highlights": "生境展览、室内学习、湿地步道",
+      "question": "带孩子先看展还是先走湿地？",
+      "answer": "先在展厅选一种动植物认识，再到开放步道观察它适合生活的环境。"
+    },
+    "en": {
+      "tagline": "Read the Dalseong Wetland through exhibits and trails",
+      "highlights": "Habitat displays, indoor learning and wetland paths",
+      "question": "Should families start indoors or on the trail?",
+      "answer": "Pick one animal or plant in the exhibit first, then look for the kind of habitat it uses along the open trail."
+    },
+    "ja": {
+      "tagline": "展示から散策路へ、達城湿地を知る",
+      "highlights": "生息環境の展示、屋内学習、湿地の道",
+      "question": "親子では展示と散策のどちらを先にしますか？",
+      "answer": "展示で動植物を一つ選び、公開の散策路でどんな環境に暮らすかを見てみましょう。"
+    },
+    "ko": {
+      "tagline": "전시에서 탐방로로 이어지는 달성습지",
+      "highlights": "서식지 전시, 실내 학습, 습지 탐방로",
+      "question": "아이와 전시와 탐방 중 무엇부터 하나요?",
+      "answer": "전시에서 동식물 하나를 고른 뒤 열린 탐방로에서 그 생물이 살 만한 환경을 찾아보세요."
+    }
+  },
+  "daemyeongyusuji": {
+    "zh": {
+      "tagline": "大邱蓄洪空间里的芦苇湿地",
+      "highlights": "芦苇带、低洼蓄水区、指定步道",
+      "question": "自驾能把车停在步道入口吗？",
+      "answer": "蓄洪池没有专用停车场。先规划合法停车点，再步行到开放入口，别停在维护通道。"
+    },
+    "en": {
+      "tagline": "A reed wetland in Daegu’s flood-retention landscape",
+      "highlights": "Reeds, low flood-storage ground and marked paths",
+      "question": "Can I park at the trail entrance?",
+      "answer": "The basin has no dedicated car park. Plan a legal parking location and walk to the open entrance, keeping maintenance access clear."
+    },
+    "ja": {
+      "tagline": "大邱の遊水地に広がるヨシ原",
+      "highlights": "ヨシ原、低い貯水地、指定路",
+      "question": "散策路の入口に駐車できますか？",
+      "answer": "専用駐車場はありません。駐車できる場所から開放入口へ歩き、管理用道路を空けます。"
+    },
+    "ko": {
+      "tagline": "대구 유수지에 펼쳐지는 갈대 습지",
+      "highlights": "갈대밭, 낮은 저류지, 지정 탐방로",
+      "question": "탐방로 입구에 차를 세워도 되나요?",
+      "answer": "전용 주차장이 없습니다. 주차가 허용된 곳에서 개방 입구까지 걸어가고 관리 통로는 비워 두세요."
+    }
+  },
+  "gangjeonggoryeongbo": {
+    "zh": {
+      "tagline": "在大邱与高灵之间看洛东江水堰",
+      "highlights": "跨河堰体、大邱河岸、骑行通道",
+      "question": "只在大邱一侧也能看清水堰吗？",
+      "answer": "从多斯邑一侧沿公共江岸走到开阔处，就能把堰体和高灵方向的对岸放进同一视野。"
+    },
+    "en": {
+      "tagline": "A Nakdong weir between Daegu and Goryeong",
+      "highlights": "Cross-river structure, Daegu bank and cycling corridor",
+      "question": "Can I see the weir without crossing the river?",
+      "answer": "Walk to an open view on the public riverside in Dasa. The weir and the far bank toward Goryeong are visible together."
+    },
+    "ja": {
+      "tagline": "大邱と高霊の間で見る洛東江の堰",
+      "highlights": "川を横切る堰、大邱側の岸、自転車道",
+      "question": "渡らずに堰をよく見られますか？",
+      "answer": "多斯邑側の公共の川岸で視界が開ける所まで歩くと、堰と高霊側の対岸を一緒に見渡せます。"
+    },
+    "ko": {
+      "tagline": "대구와 고령 사이 낙동강을 가로지르는 보",
+      "highlights": "강을 가로지르는 보, 대구 쪽 강둑, 자전거길",
+      "question": "강을 건너지 않고도 보를 볼 수 있나요?",
+      "answer": "다사 쪽 공용 강변에서 시야가 트인 곳까지 걸으면 보와 고령 쪽 강둑이 함께 보입니다."
+    }
+  },
+  "dalseong-hamokjeong": {
+    "zh": {
+      "tagline": "河滨面的朝鲜王朝别堂",
+      "highlights": "木构别堂、开敞廊台、庭院视线",
+      "question": "只有十几分钟时怎么取舍？",
+      "answer": "从开放处看临院的屋檐和廊台，再略移到侧面看别堂与庭院的关系。"
+    },
+    "en": {
+      "tagline": "A Joseon detached hall in Habin",
+      "highlights": "Timber hall, open veranda and courtyard views",
+      "question": "What should I see on a very short visit?",
+      "answer": "Use the public approach to see the courtyard-facing eaves and veranda, then move slightly to the side for the relationship between hall and court."
+    },
+    "ja": {
+      "tagline": "河浜面に残る朝鮮王朝の別堂",
+      "highlights": "木造別堂、開放的な縁側、庭への視線",
+      "question": "短時間なら何を見ますか？",
+      "answer": "公開範囲で庭に面する軒と縁側を見て、少し横から堂と庭の位置関係を見ます。"
+    },
+    "ko": {
+      "tagline": "하빈면에 남은 조선 시대 별당",
+      "highlights": "목조 별당, 열린 툇마루, 마당 전망",
+      "question": "짧게 들르면 무엇을 보나요?",
+      "answer": "공개된 곳에서 마당을 향한 처마와 툇마루를 보고 옆으로 조금 이동해 별당과 뜰의 관계를 보세요."
+    }
+  },
+  "dalseong-samgaheon-gotaek": {
+    "zh": {
+      "tagline": "从妙里村巷看三可轩的宅院层次",
+      "highlights": "瓦屋、围墙、村巷与绿荫",
+      "question": "古宅适合夜间专程去吗？",
+      "answer": "把参观排在白天，从公共巷道看院墙和瓦屋，给仍在这里生活的住户留出私人空间。"
+    },
+    "en": {
+      "tagline": "Samgaheon’s compound viewed from Myo-ri’s lanes",
+      "highlights": "Tiled houses, enclosing walls and shaded lanes",
+      "question": "Should I make a special trip here at night?",
+      "answer": "Visit in daylight and use public lanes to view the walls and roofs. Leave private space for people who live here."
+    },
+    "ja": {
+      "tagline": "妙里の路地から見る三可軒の屋敷構成",
+      "highlights": "瓦屋根、塀、木陰の路地",
+      "question": "夜に訪ねるのに向いていますか？",
+      "answer": "日中に公道から塀と瓦屋根を見ます。住民の生活空間には立ち入りません。"
+    },
+    "ko": {
+      "tagline": "묘리 골목에서 보는 삼가헌 고택의 짜임",
+      "highlights": "기와지붕, 담장, 그늘진 골목",
+      "question": "밤에 일부러 들러도 좋나요?",
+      "answer": "낮에 공용 골목에서 담과 지붕을 보세요. 주민이 생활하는 사적 공간은 비워 둡니다."
+    }
+  },
+  "dalseong-taegojeong": {
+    "zh": {
+      "tagline": "从六臣祠街走到太古亭",
+      "highlights": "朝鲜木构、地台、相连院墙",
+      "question": "怎样看出太古亭与周边建筑的区别？",
+      "answer": "先看亭前木柱和抬高的地台，再向后退一步看它和邻近院墙的关系。"
+    },
+    "en": {
+      "tagline": "Taegojeong from Yuksinsa-gil",
+      "highlights": "Joseon timberwork, raised platform and adjoining walls",
+      "question": "How do I distinguish the pavilion from the surrounding buildings?",
+      "answer": "Find its timber columns and raised platform first, then step back to see how they relate to neighbouring walls."
+    },
+    "ja": {
+      "tagline": "六臣祠キルから太古亭へ",
+      "highlights": "朝鮮王朝期の木組み、高床、連なる塀",
+      "question": "周りの建物との違いはどこに出ますか？",
+      "answer": "木柱と高い床を先に見て、一歩下がって隣の塀との関係を見ます。"
+    },
+    "ko": {
+      "tagline": "육신사길을 따라 만나는 태고정",
+      "highlights": "조선 목조 구조, 높인 마루, 옆 담장",
+      "question": "주변 건물과 어떻게 구분해 보나요?",
+      "answer": "나무 기둥과 높인 마루를 먼저 본 다음 한발 물러서 이웃 담과 어떻게 연결되는지 보세요."
+    }
+  },
+  "nokdongseowon": {
+    "zh": {
+      "tagline": "在鹿洞书院认识金忠善的纪念传统",
+      "highlights": "前院、木构厅堂、相邻的友好馆",
+      "question": "书院和友好馆哪边先看？",
+      "answer": "想先了解人物，就先看友好馆展览；想先看建筑，可以从书院前院走起再去展馆。"
+    },
+    "en": {
+      "tagline": "Kim Chung-seon’s legacy at Nokdongseowon",
+      "highlights": "Front court, timber hall and nearby Friendship Center",
+      "question": "Which should I visit first, the academy or the centre?",
+      "answer": "Start at the centre for biography and context, or begin in the academy court if architecture comes first for you."
+    },
+    "ja": {
+      "tagline": "鹿洞書院で知る金忠善の顕彰",
+      "highlights": "前庭、木造の堂、隣の友好館",
+      "question": "書院と友好館はどちらを先に見ますか？",
+      "answer": "人物の背景から知りたいなら友好館、建築から見たいなら書院の前庭を先に訪れます。"
+    },
+    "ko": {
+      "tagline": "녹동서원에서 보는 김충선의 자취",
+      "highlights": "앞마당, 목조 전각, 이웃한 우호관",
+      "question": "서원과 우호관 중 어디부터 가나요?",
+      "answer": "인물 배경을 먼저 알고 싶으면 우호관, 건축을 먼저 보고 싶으면 서원 마당에서 시작하세요."
+    }
+  },
+  "dalseong-haniruhogwan": {
+    "zh": {
+      "tagline": "在友鹿里看金忠善与韩日交流展",
+      "highlights": "人物资料、交流主题、书院联游",
+      "question": "逢周一如何调整嘉昌行程？",
+      "answer": "把友好馆室内展另排在开馆日。当天可把行程集中在户外，出发前再查看书院访客通道。"
+    },
+    "en": {
+      "tagline": "Kim Chung-seon and Korea–Japan exchange in Urok",
+      "highlights": "Biographical displays, exchange history and the adjacent academy",
+      "question": "What if my Gachang outing falls on a Monday?",
+      "answer": "Save the indoor exhibition for an opening day. For the Monday outing, focus on outdoor stops and check the academy’s visitor access before leaving."
+    },
+    "ja": {
+      "tagline": "友鹿里で見る金忠善と韓日交流の展示",
+      "highlights": "人物資料、交流史、書院との組み合わせ",
+      "question": "月曜の嘉昌行きはどう調整しますか？",
+      "answer": "友好館の屋内展示は開館日に回します。月曜は屋外を中心にし、書院の見学経路を出発前に確認しましょう。"
+    },
+    "ko": {
+      "tagline": "우록에서 보는 김충선과 한일 교류 전시",
+      "highlights": "인물 자료, 교류 역사, 서원 연계 관람",
+      "question": "월요일 가창 일정은 어떻게 바꾸나요?",
+      "answer": "우호관 실내 전시는 개관일로 옮기세요. 월요일은 야외에 집중하고 서원 관람 동선을 출발 전에 확인하세요."
+    }
+  },
+  "wolgwangsubyeongongwon": {
+    "zh": {
+      "tagline": "沿桃源洞水岸看山线和倒影",
+      "highlights": "贴水木栈道、水面倒影、远山",
+      "question": "只走一小段也有水景吗？",
+      "answer": "从公园入口先接岸边，走到第一个视野开阔处即可看水面和山线，然后按原路返回。"
+    },
+    "en": {
+      "tagline": "Water reflections and hills along the Dowon shore",
+      "highlights": "Low boardwalk, reflections and distant hills",
+      "question": "Can I see the water on a short walk?",
+      "answer": "Follow the shoreline from the entrance to the first open view for water and hills, then return the same way."
+    },
+    "ja": {
+      "tagline": "桃源洞の水辺で見る反射と山並み",
+      "highlights": "水際の木道、水面の反射、遠くの山",
+      "question": "短い散歩でも水景は見られますか？",
+      "answer": "入口から岸辺へ出て、最初に視界が開ける場所で水面と山を見たら、同じ道を戻れます。"
+    },
+    "ko": {
+      "tagline": "도원동 물가에서 보는 반영과 산줄기",
+      "highlights": "물가 데크, 물에 비친 풍경, 먼 산",
+      "question": "짧게 걸어도 물 풍경을 볼 수 있나요?",
+      "answer": "입구에서 물가를 따라 처음 시야가 트이는 곳까지 가면 물과 산이 보입니다. 같은 길로 돌아오세요."
+    }
+  },
+  "daeguduryugongwon": {
+    "zh": {
+      "tagline": "在大邱市区走一段树荫园路",
+      "highlights": "绿地、树荫坡道、开阔园路",
+      "question": "怎样避免从另一侧出园？",
+      "answer": "入园时记住头流公园路入口，选环线，并在每次转弯时留意回原入口的指示。"
+    },
+    "en": {
+      "tagline": "A shaded park walk in urban Daegu",
+      "highlights": "Broad greens, shaded slopes and open paths",
+      "question": "How can I return to the same entrance?",
+      "answer": "Save your Duryugongwon-ro entrance when you arrive, choose a loop and check return signs at junctions."
+    },
+    "ja": {
+      "tagline": "大邱市街で歩く木陰の園路",
+      "highlights": "緑地、木陰の坂、開けた園路",
+      "question": "同じ入口へ戻るにはどうしますか？",
+      "answer": "頭流公園路の入口を記録して周回路を選び、分岐ごとに戻る方向を確認します。"
+    },
+    "ko": {
+      "tagline": "대구 도심을 걷는 그늘진 공원길",
+      "highlights": "넓은 녹지, 그늘 비탈길, 열린 산책로",
+      "question": "처음 들어온 곳으로 어떻게 돌아오나요?",
+      "answer": "두류공원로 입구를 저장하고 순환길을 고르세요. 갈림길에서는 처음 입구로 가는 표지를 확인하세요."
+    }
+  },
+  "daeguapsangongwon": {
+    "zh": {
+      "tagline": "从城市边缘进入前山北侧山谷",
+      "highlights": "山林步道、北侧谷地、城市边缘",
+      "question": "一定要走到观景台吗？",
+      "answer": "短程可沿一条标记谷道往返。打算加观景台时，单独核对所选登山口和下山时间。"
+    },
+    "en": {
+      "tagline": "From the city edge into Apsan’s northern valleys",
+      "highlights": "Wooded paths, northern valleys and the urban edge",
+      "question": "Do I have to hike as far as the observatory?",
+      "answer": "For a short outing, follow one marked valley path out and back. For the observatory, plan a specific trailhead and descent time."
+    },
+    "ja": {
+      "tagline": "街の縁から前山北側の谷へ",
+      "highlights": "林道、北向きの谷、市街地との境目",
+      "question": "展望台まで歩く必要はありますか？",
+      "answer": "短い散歩は標識のある谷道を往復します。展望台も行くなら登山口と下山時刻を決めます。"
+    },
+    "ko": {
+      "tagline": "도심 가장자리에서 앞산 북쪽 골짜기로",
+      "highlights": "숲길, 북쪽 계곡, 도시 경계",
+      "question": "전망대까지 꼭 가야 하나요?",
+      "answer": "짧게 걸으려면 표시된 계곡 길을 왕복하세요. 전망대를 더한다면 들머리와 하산 시각을 따로 정하세요."
+    }
+  },
+  "daegu-gyesandongseongdang": {
+    "zh": {
+      "tagline": "在西城路看桂山圣堂的砖墙与双塔",
+      "highlights": "砖砌立面、尖拱、成对塔楼",
+      "question": "正逢弥撒还能看建筑吗？",
+      "answer": "在公共人行道看外立面和双塔，给进出教堂的人让路；室内参观留到礼仪结束后。"
+    },
+    "en": {
+      "tagline": "Brickwork and twin towers on Seoseong-ro",
+      "highlights": "Brick façade, pointed arches and twin towers",
+      "question": "Can I see the architecture during Mass?",
+      "answer": "View the façade and towers from the public sidewalk, keep church access clear and leave any interior visit until after the service."
+    },
+    "ja": {
+      "tagline": "西城路で見る桂山聖堂のれんがと双塔",
+      "highlights": "れんがの正面、尖頭アーチ、双塔",
+      "question": "ミサの時間にも建築を見られますか？",
+      "answer": "公共の歩道から正面と双塔を見ます。出入口を空け、堂内の見学はミサの後に回します。"
+    },
+    "ko": {
+      "tagline": "서성로에서 보는 계산성당의 벽돌과 쌍탑",
+      "highlights": "벽돌 정면, 뾰족 아치, 두 탑",
+      "question": "미사 중에도 건축을 볼 수 있나요?",
+      "answer": "공용 보도에서 외벽과 탑을 보세요. 출입로를 비우고 실내 관람은 미사 뒤로 미룹니다."
+    }
+  }
+}

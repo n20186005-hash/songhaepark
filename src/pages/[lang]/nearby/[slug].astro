@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { languagesList } from '../../../i18n/ui';
 import { closestPlaces, nearby, nearbyPath, operators, placeMap, places } from '../../../i18n/nearby';
 import { guideLabels, nearbyGuides, nearbyOperators } from '../../../i18n/nearby-guide';
+import { lodgingFor, parkingFor, photoCreditFor, practicalCopy, rulesFor, visitCopy, visitDetails, visitLabels } from '../../../i18n/nearby-visit';
 import type { Place } from '../../../i18n/nearby';
 
 export function getStaticPaths() {
@@ -18,6 +19,11 @@ const labels = nearby[lang];
 const { name, guide } = place.text[lang];
 const sections = guideLabels[lang];
 const extra = nearbyGuides[place.slug][lang];
+const visit = visitCopy[place.slug][lang];
+const v = visitLabels[lang];
+const practical = practicalCopy[lang];
+const details = visitDetails[place.slug];
+const parking = parkingFor(place.slug, lang);
 const address = lang === 'en' ? place.addressEn : place.address;
 const map = placeMap(place);
 const directions = new URL('https://www.google.com/maps/dir/');
@@ -34,23 +40,31 @@ const operator = verifiedOperator?.name[lang] ?? operators[place.slug]?.[lang];
 const operatorSource = verifiedOperator?.source ?? (place.slug === 'songhaeginyeomgwan-seonbicheheomgwan'
   ? 'https://council.dalseong.go.kr/mnts/asvr/cnts/utl/FileDownload.php?params=c1FQeEJKclVUY1gzMk5Mcm1XVlJudz09#page=89'
   : place.website ? `https://${place.website}/` : undefined);
-const visitorSource = place.website ? `https://${place.website}/` : place.source;
-const hours = place.hours === 'always' ? labels.always : place.hours;
+const visitorSource = details?.source ?? (place.website ? `https://${place.website}/` : place.source);
+const baseHours = place.hours === 'always' ? labels.always : place.hours;
+const hours = details?.hours?.[lang] ?? [baseHours, place.closed && labels.closed].filter(Boolean).join(' · ');
+const admission = details?.admission?.[lang] ?? (place.free ? labels.free : '');
+const transit = details?.transit?.[lang] ?? labels.transit;
 const facts = [
   [labels.address, address],
   [labels.operator, operator],
-  [labels.hours, [hours, place.closed && labels.closed].filter(Boolean).join(' · ')],
-  [labels.fee, place.free && labels.free],
+  [labels.hours, hours || v.hoursLink, hours ? undefined : visitorSource],
+  [labels.fee, admission || v.feeLink, admission ? undefined : visitorSource],
+  [v.parking, parking],
   [labels.phone, place.phone],
 ].filter(([, value]) => value);
 const faq = [
   [labels.where, address],
-  [labels.when, labels.whenAnswer],
-  [labels.bus, labels.transit],
-  [labels.reviewsQuestion, labels.readReviews],
+  [labels.when, labels.whenAnswer, visitorSource],
+  [labels.bus, transit, transitDirections.href],
+  [labels.reviewsQuestion, labels.readReviews, map],
   [labels.next, labels.nextAnswer],
   [sections.walkQuestion, extra.walk],
   [sections.photoQuestion, extra.photo],
+  [visit.question, visit.answer],
+  [practical.parkingQuestion, parking ? `${parking}. ${practical.parkingMap}` : practical.parkingMap, map],
+  [practical.hoursQuestion, hours || v.hoursLink, visitorSource],
+  [practical.accessQuestion, place.address],
 ];
 const structuredData = {
   '@context': 'https://schema.org',
@@ -66,38 +80,49 @@ const structuredData = {
 };
 ---
 
-<BaseLayout title={`${name} | ${labels.title}`} description={guide} path={path} image={place.image}>
+<BaseLayout title={`${name} | ${labels.title}`} description={`${visit.tagline} · ${guide}`} path={path} image={place.image}>
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(structuredData)}></script>
   <article class="section-padding max-w-4xl mx-auto px-4 space-y-10">
     <div>
       <a class="underline" href={`/${lang}/nearby/`}>{labels.title}</a>
       <h1 class="font-display text-4xl sm:text-5xl font-semibold mt-4 mb-4">{name}</h1>
-      <p class="text-lg" style="color: var(--text-secondary);">{guide}</p>
-      <p class="mt-3"><a class="underline" href={map}>{labels.map}</a>{hours && ` · ${hours}`}</p>
+      <p class="text-lg" style="color: var(--text-secondary);">{visit.tagline}</p>
+      <p class="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+        <a class="underline" href={map}>{labels.map}</a>
+        <a class="underline" href={map}>{labels.reviews}</a>
+        {hours ? <span>{hours}</span> : <a class="underline" href={visitorSource}>{labels.hours}</a>}
+      </p>
     </div>
     <figure>
       <img class="w-full aspect-video object-contain rounded-xl" style="background: var(--bg-secondary);" src={place.image} alt={name} fetchpriority="high" decoding="async" />
-      <figcaption class="mt-2 text-sm" style="color: var(--text-secondary);">{labels.photo} · {place.photoCredit}</figcaption>
+      <figcaption class="mt-2 text-sm" style="color: var(--text-secondary);">{labels.photo} · {photoCreditFor(place.photoCredit, lang)}</figcaption>
     </figure>
     <section id="about" class="rounded-xl border p-5 sm:p-7" style="border-color: var(--border-color); background: var(--card-bg);">
       <h2 class="font-display text-2xl font-semibold mb-3">{sections.about(name)}</h2>
       {operator && <p class="mb-2 font-semibold">{sections.managed(operator)}</p>}
-      <p>{extra.background}</p>
       <p class="mt-3 flex flex-wrap gap-4">
         {operator && operatorSource && <a class="underline" href={operatorSource}>{labels.operator}</a>}
         {!operator && <a class="underline" href={visitorSource}>{sections.enquiry}</a>}
         {!operator && place.phone && <a class="underline" href={`tel:${place.phone.replaceAll(' ', '')}`}>{place.phone}</a>}
       </p>
     </section>
+    <section id="explore">
+      <h2 class="font-display text-2xl font-semibold mb-3">{v.intro}</h2>
+      <p>{guide}</p>
+      <h3 class="font-display text-xl font-semibold mt-5 mb-2">{v.tips}</h3>
+      <p>{visit.answer}</p>
+      <h3 class="font-display text-xl font-semibold mt-5 mb-2">{v.highlights}</h3>
+      <p>{visit.highlights}</p>
+    </section>
     <section>
       <h2 class="font-display text-2xl font-semibold mb-4">{labels.info}</h2>
       <dl class="rounded-xl border divide-y" style="border-color: var(--border-color);">
-        {facts.map(([label, value]) => (
+        {facts.map(([label, value, link]) => (
           <div class="grid gap-1 sm:grid-cols-[10rem_1fr] p-3" style="border-color: var(--border-color);">
             <dt class="font-semibold">{label}</dt>
-            <dd>{label === labels.operator && operatorSource
+            <dd lang={label === labels.address && lang !== 'en' ? 'ko' : undefined}>{label === labels.operator && operatorSource
               ? <a class="underline" href={operatorSource}>{value}</a>
-              : value}</dd>
+              : link ? <a class="underline" href={link}>{value}</a> : value}</dd>
           </div>
         ))}
       </dl>
@@ -106,28 +131,63 @@ const structuredData = {
         <a class="underline" href={place.source}>{labels.source}</a>
       </p>
     </section>
+    <section id="opening-hours">
+      <h2 class="font-display text-2xl font-semibold mb-3">{labels.hours}</h2>
+      {hours ? <p>{hours}</p> : <a class="underline" href={visitorSource}>{v.hoursLink}</a>}
+    </section>
+    <section id="admission">
+      <h2 class="font-display text-2xl font-semibold mb-3">{labels.fee}</h2>
+      {admission ? <p>{admission}</p> : <a class="underline" href={visitorSource}>{v.feeLink}</a>}
+      {admission && details?.admission && <p class="mt-2"><a class="underline" href={visitorSource}>{v.official}</a></p>}
+    </section>
+    <section id="transport">
+      <h2 class="font-display text-2xl font-semibold mb-3">{labels.route}</h2>
+      <p>{transit}</p>
+      {details?.transit && <p class="mt-2">{labels.transit}</p>}
+      {parking && <p class="mt-2">{parking}</p>}
+      <p class="mt-3 flex flex-wrap gap-4"><a class="underline" href={directions.href}>{labels.directions}</a><a class="underline" href={transitDirections.href}>{sections.transitMap}</a></p>
+    </section>
+    <section id="discover">
+      <h2 class="font-display text-2xl font-semibold mb-3">{v.discovery}</h2>
+      <p>{extra.background}</p>
+    </section>
     <section id="walk">
       <h2 class="font-display text-2xl font-semibold mb-3">{sections.walk}</h2>
-      <p>{extra.walk}</p>
-      <h3 class="font-display text-xl font-semibold mt-5 mb-2">{sections.photo}</h3>
+      <ol class="list-decimal pl-6 space-y-2">
+        <li><a class="underline" href={map}>{v.start}</a> · <span lang={lang === 'en' ? 'en' : 'ko'}>{address}</span></li>
+        <li>{extra.walk}</li>
+      </ol>
+    </section>
+    <section id="visit-rules">
+      <h2 class="font-display text-2xl font-semibold mb-3">{v.rules}</h2>
+      <p>{rulesFor(place.slug, lang)}</p>
+    </section>
+    <section id="photo-spots">
+      <h2 class="font-display text-2xl font-semibold mb-3">{sections.photo}</h2>
       <p>{extra.photo}</p>
     </section>
-    <section>
-      <h2 class="font-display text-2xl font-semibold mb-3">{labels.route}</h2>
-      <p class="mb-2 font-medium">{address}</p>
-      <p>{labels.transit}</p>
-      <p class="mt-3 flex flex-wrap gap-4"><a class="underline" href={map}>{labels.map}</a><a class="underline" href={directions.href}>{labels.directions}</a><a class="underline" href={transitDirections.href}>{sections.transitMap}</a></p>
+    <section id="lodging">
+      <h2 class="font-display text-2xl font-semibold mb-3">{v.lodging}</h2>
+      <p>{lodgingFor(place.slug, lang)}</p>
     </section>
-    <section>
+    <section id="reviews">
       <h2 class="font-display text-2xl font-semibold mb-3">{labels.reviews}</h2>
+      <p class="mb-2">{v.reading}</p>
       <a class="underline" href={map}>{labels.readReviews}</a>
+    </section>
+    <section id="arrival">
+      <h2 class="font-display text-2xl font-semibold mb-3">{v.arrival}</h2>
+      <p class="font-medium" lang={lang === 'en' ? 'en' : 'ko'}>{address}</p>
+      {lang === 'en' && <p class="mt-2">{v.koAddress} · <span lang="ko">{place.address}</span></p>}
+      <p class="mt-2">{v.carry}</p>
+      <p class="mt-3"><a class="underline" href={map}>{labels.map}</a></p>
     </section>
     <section>
       <h2 class="font-display text-2xl font-semibold mb-3">{labels.faq}</h2>
-      {faq.map(([question, answer], index) => (
+      {faq.map(([question, answer, href]) => (
         <details class="border-b py-3" style="border-color: var(--border-color);">
           <summary class="cursor-pointer font-semibold">{question}</summary>
-          <p class="mt-2">{index === 3 ? <a class="underline" href={map}>{answer}</a> : answer}</p>
+          <p class="mt-2" lang={answer === place.address ? 'ko' : undefined}>{href ? <a class="underline" href={href}>{answer}</a> : answer}</p>
         </details>
       ))}
     </section>
